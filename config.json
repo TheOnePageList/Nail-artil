@@ -1,0 +1,543 @@
+{
+  "brand": {
+    "name": "Nail Artilery",
+    "nameUpper": "Busisiwe Mazibuko",
+    "monogram": "!",
+    "subtitle": "",
+    "tagline": "Nails for guns ♥",
+    "location": "Highveld Region, Secunda",
+    "footerLine": "Clean ♥ Safe ♥ Affordable ♥ Quality Nails",
+    "year": 2026
+  },
+  "meta": {
+    "title": "Busisiwe Mazibuko - Highveld Nail Artilery",
+    "description": "Good nails, Good mood. Manicure, gel polish, nail art & pedicures in Secunda, Highveld. Book on WhatsApp."
+  },
+  "theme": {
+    "accentDark": "#f40b83",
+    "accentLight": "#C2185B",
+    "defaultMode": "light"
+  },
+  "links": {
+    "whatsappNumber": "27681853317",
+    "whatsappGreeting": "Hi Nail Artilery! I want to book an appointment, arm me to the nail...",
+    "tiktok": "https://www.tiktok.com/",
+    "instagram": "https://www.instagram.com/",
+    "facebook": "https://www.facebook.com/",
+    "priceList": "",
+    "gallery": ""
+  },
+  "contact": {
+    "heading": "Book an appointment",
+    "text": "Send a message on WhatsApp with the service you want and we will confirm a time.",
+    "hours": "",
+    "address": "Secunda"
+  },
+  "sections": {
+    "showHero": true,
+    "showLinks": true,
+    "showServices": true,
+    "showContact": false,
+    "servicesTitle": "Price List"
+  },
+  "hero": {
+    "taglines": [
+      "Nails for guns ♥",
+      "Treat yourself, you deserve it ♥",
+      "Affordable ♥ Quality Nails",
+      "Christmas nail specials are here !!",
+      "Contact us today!"
+    ],
+    "slides": [
+      {
+        "image": "slide-flatlay.jpg",
+        "alt": "Pink, lavender and blue polish bottles with gold hearts"
+      },
+      {
+        "image": "slide-french.jpg",
+        "alt": "Pink French tip nails with tiny white flowers"
+      },
+      {
+        "image": "slide-chrome.jpg",
+        "alt": "Pink chrome nails with gold flakes"
+      },
+      {
+        "image": "slide-pedicure.jpg",
+        "alt": "Pink and lavender pedicure with heart art"
+      },
+      {
+        "image": "slide-trio.jpg",
+        "alt": "Pink, lavender and blue polish bottles with confetti"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "key": "classic",
+      "label": "Classic & Trendy",
+      "color": "#D6336C"
+    },
+    {
+      "key": "glam",
+      "label": "Gel & Glam",
+      "color": "#8B7BC8"
+    },
+    {
+      "key": "duos",
+      "label": "Duo Specials",
+      "color": "#E8A87C"
+    }
+  ],
+  "services": [
+    {
+      "title": "Classic Manicure",
+      "category": "classic",
+      "price": "300",
+      "duration": "± 45 min",
+      "image": "slide-french.jpg",
+      "desc": "A clean, classic manicure — shaped, buffed and finished to perfection.",
+      "options": [],
+      "includes": [
+        "Nail shaping",
+        "Cuticle care",
+        "Hand massage"
+      ],
+      "wa": "Hi Nail With Zee! I want to book a Classic Manicure.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Plain Gel Polish",
+      "category": "classic",
+      "price": "150",
+      "duration": "± 1 hour",
+      "image": "slide-flatlay.jpg",
+      "desc": "Glossy gel polish in your colour of choice — long-lasting shine.",
+      "options": [],
+      "includes": [
+        "Gel polish",
+        "Top coat finish"
+      ],
+      "wa": "Hi Nail With Zee! I want to book Plain Gel Polish.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Soft Gel Extension",
+      "category": "classic",
+      "price": "200",
+      "duration": "± 1.5 hours",
+      "image": "slide-chrome.jpg",
+      "desc": "Soft gel extensions for length and strength, finished with gel polish.",
+      "options": [],
+      "includes": [
+        "Soft gel extensions",
+        "Gel polish finish"
+      ],
+      "wa": "Hi Nail With Zee! I want to book a Soft Gel Extension.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Basic Nail Art",
+      "category": "classic",
+      "price": "10",
+      "duration": "± 15 min",
+      "image": "card-nailart-photo.jpg",
+      "desc": "A touch of art — dots, lines, hearts or a single accent nail.",
+      "options": [],
+      "includes": [
+        "1 accent nail",
+        "Your design of choice"
+      ],
+      "wa": "Hi Nail With Zee! I want to add Basic Nail Art.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Full Chrome Design",
+      "category": "classic",
+      "price": "180",
+      "duration": "± 1 hour",
+      "image": "slide-chrome.jpg",
+      "desc": "Full chrome — mirror shine in pink, gold or your colour.",
+      "options": [],
+      "includes": [
+        "Chrome powder finish",
+        "Top coat"
+      ],
+      "wa": "Hi Nail With Zee! I want to book a Full Chrome Design.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Full French Tip Set",
+      "category": "classic",
+      "price": "250",
+      "duration": "± 1.5 hours",
+      "image": "slide-french.jpg",
+      "desc": "The classic French tip set — clean, elegant, timeless.",
+      "options": [],
+      "includes": [
+        "French tips",
+        "Gel finish"
+      ],
+      "wa": "Hi Nail With Zee! I want to book a Full French Tip Set.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Nail Repair",
+      "category": "classic",
+      "price": "30",
+      "duration": "± 20 min",
+      "image": "slide-flatlay.jpg",
+      "desc": "One broken nail? We fix it — good as new.",
+      "options": [],
+      "includes": [
+        "Single nail repair"
+      ],
+      "wa": "Hi Nail With Zee! I need a Nail Repair.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Manicure + Gel Polish",
+      "category": "glam",
+      "price": "100",
+      "duration": "± 1 hour",
+      "image": "slide-french.jpg",
+      "desc": "Manicure and gel polish together — the everyday favourite.",
+      "options": [],
+      "includes": [
+        "Manicure",
+        "Gel polish"
+      ],
+      "wa": "Hi Nail With Zee! I want to book Manicure + Gel Polish.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Plain Gel Polish Toes",
+      "category": "glam",
+      "price": "120",
+      "duration": "± 45 min",
+      "image": "slide-pedicure.jpg",
+      "desc": "Neat gel polish toes that last for weeks.",
+      "options": [],
+      "includes": [
+        "Gel polish toes"
+      ],
+      "wa": "Hi Nail With Zee! I want to book Plain Gel Polish Toes.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Premium Nail Art",
+      "category": "glam",
+      "price": "15",
+      "duration": "± 30 min",
+      "image": "card-nailart-photo.jpg",
+      "desc": "Detailed art — hand-painted designs, leopard, chrome accents and more.",
+      "options": [],
+      "includes": [
+        "Hand-painted design",
+        "Your inspo welcome"
+      ],
+      "wa": "Hi Nail With Zee! I want to book Premium Nail Art.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Gel Removal",
+      "category": "glam",
+      "price": "50",
+      "duration": "± 30 min",
+      "image": "slide-flatlay.jpg",
+      "desc": "Safe, gentle gel removal — no damage, no peeling.",
+      "options": [],
+      "includes": [
+        "Gentle removal",
+        "Nail care"
+      ],
+      "wa": "Hi Nail With Zee! I want to book a Gel Removal.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Gel X Polish with Pedicure",
+      "category": "glam",
+      "price": "190",
+      "duration": "± 1.5 hours",
+      "image": "slide-pedicure.jpg",
+      "desc": "Gel X polish plus a full pedicure — hands and feet done.",
+      "options": [],
+      "includes": [
+        "Gel X polish",
+        "Full pedicure"
+      ],
+      "wa": "Hi Nail With Zee! I want to book Gel X Polish with Pedicure.",
+      "priceType": "fixed",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    },
+    {
+      "title": "Duo Specials",
+      "category": "duos",
+      "price": "140",
+      "duration": "± 1.5 hours",
+      "image": "slide-trio.jpg",
+      "desc": "Christmas Duo Specials — two treatments, one sweet price.",
+      "options": [
+        {
+          "label": "Classic Manicure + Gel Polish",
+          "price": 140
+        },
+        {
+          "label": "Basic Spa Pedicure + Gel Toes Polish",
+          "price": 220
+        },
+        {
+          "label": "Gel Polish Hands + Gel Toes",
+          "price": 210
+        },
+        {
+          "label": "Gel Extensions + Gel Polish Toes",
+          "price": 260
+        }
+      ],
+      "includes": [
+        "Pick your duo below",
+        "Limited time"
+      ],
+      "wa": "Hi Nail With Zee! I want to book a Duo Special.",
+      "priceType": "from",
+      "disclaimer": "Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early."
+    }
+  ],
+  "pricing": {
+    "currencySymbol": "R",
+    "currencyCode": "ZAR",
+    "priceNote": "Christmas Duo Specials — limited time"
+  },
+  "booking": {
+    "channel": "whatsapp",
+    "phone": "0658812914",
+    "email": "",
+    "formUrl": "",
+    "depositAmount": "",
+    "depositNote": ""
+  },
+  "contactLinks": {
+    "style": "both",
+    "colorMode": "accent",
+    "links": [
+      {
+        "id": "whatsapp",
+        "enabled": true,
+        "color": "#25D366"
+      },
+      {
+        "id": "tiktok",
+        "enabled": false,
+        "color": "#8B7BC8"
+      },
+      {
+        "id": "phone",
+        "enabled": false,
+        "color": "#5B8DC9"
+      },
+      {
+        "id": "location",
+        "enabled": false,
+        "color": "#D6336C"
+      },
+      {
+        "id": "instagram",
+        "enabled": true
+      },
+      {
+        "id": "facebook",
+        "enabled": false
+      },
+      {
+        "id": "pricelist",
+        "enabled": true
+      },
+      {
+        "id": "gallery",
+        "enabled": true
+      },
+      {
+        "id": "email",
+        "enabled": false
+      },
+      {
+        "id": "website",
+        "enabled": false
+      }
+    ]
+  },
+  "addons": [
+    {
+      "id": "aftercare-kit",
+      "label": "Aftercare kit",
+      "price": 120,
+      "desc": "Take-home cuticle oil + nail file kit"
+    },
+    {
+      "id": "Removal of previous set",
+      "label": "Removal of previous set",
+      "price": 100,
+      "desc": "Any residue or clue or blemishes of old set can be removed at an additional cost."
+    }
+  ],
+  "disclaimer": "Clean, Safe, Affordable, Quality Nails. A deposit may be required to secure your booking. Please arrive 10 minutes early.\nFor custom designs, please ensure you send a clear picture for illustration.",
+  "banking": {
+    "enabled": true,
+    "bankName": "Absa          hngytmtymytmy",
+    "accountName": "BABJNKS",
+    "payshapNumber": "478278278278",
+    "accountNumber": "52278782793",
+    "branchCode": "6000000",
+    "promo": "Pay in seconds with PayShap — no waiting, no delays. Your booking is secured the moment your payment lands."
+  },
+  "design": {
+    "corner": "soft",
+    "heroMode": "slideshow",
+    "heroHeight": "clamp(220px, 32vw, 280px)",
+    "sliderIntervalMs": 4500,
+    "lineStyle": "none",
+    "lineWidth": "1px",
+    "headingFont": "Bodoni Moda",
+    "bodyFont": "Manrope",
+    "colors": {
+      "dark": {
+        "bg": "#757070",
+        "fg": "#f6f4f5",
+        "muted": "#b4bac0",
+        "line": "#4A5058",
+        "hover": "#16181C",
+        "chip": "#d30d81",
+        "accent": "#f40b83"
+      },
+      "light": {
+        "bg": "#FFF8F2",
+        "fg": "#0F1419",
+        "muted": "#4A5A64",
+        "line": "#F3D9E2",
+        "hover": "#FDEEF4",
+        "chip": "#FDEEF4",
+        "accent": "#C2185B"
+      }
+    },
+    "brandFont": "Parisienne",
+    "heroFont": "Parisienne",
+    "brandCase": "name"
+  },
+  "fontLibrary": {
+    "headings": [
+      "Marcellus",
+      "Playfair Display",
+      "Cormorant Garamond",
+      "Cinzel",
+      "Italiana",
+      "Libre Baskerville",
+      "DM Serif Display",
+      "Fraunces",
+      "Tenor Sans",
+      "Prata",
+      "Abril Fatface",
+      "Bodoni Moda",
+      "Great Vibes"
+    ],
+    "body": [
+      "Jost",
+      "Inter",
+      "Montserrat",
+      "Poppins",
+      "Lora",
+      "Manrope",
+      "Outfit",
+      "Work Sans",
+      "Nunito Sans",
+      "Karla",
+      "DM Sans",
+      "Source Sans 3"
+    ],
+    "pairings": [
+      {
+        "name": "Current — Classic",
+        "heading": "Marcellus",
+        "body": "Jost"
+      },
+      {
+        "name": "Luxe — soft serif",
+        "heading": "Cormorant Garamond",
+        "body": "Jost"
+      },
+      {
+        "name": "Editorial — high fashion",
+        "heading": "Bodoni Moda",
+        "body": "Manrope"
+      },
+      {
+        "name": "Modern — characterful",
+        "heading": "Fraunces",
+        "body": "Work Sans"
+      },
+      {
+        "name": "Bold — statement",
+        "heading": "Abril Fatface",
+        "body": "Inter"
+      },
+      {
+        "name": "Minimal — clean",
+        "heading": "Tenor Sans",
+        "body": "Outfit"
+      }
+    ],
+    "note": "To change fonts, set design.headingFont and design.bodyFont to any names above — or any other Google Fonts name. Old short names (Playfair, Cormorant) still work."
+  },
+  "fontSizes": {
+    "brand": 35,
+    "hero": 28,
+    "sectionTitle": 22,
+    "cardTitle": 18,
+    "cardText": 12,
+    "cardMeta": 12,
+    "popupTitle": 18,
+    "popupText": 12,
+    "button": 10,
+    "smallPrint": 10,
+    "body": 20
+  },
+  "textSizes": {},
+  "labels": {
+    "servicesWord": "Services",
+    "servicesWordLower": "services",
+    "navAbout": "About",
+    "navServices": "Services",
+    "navContact": "Contact",
+    "bookButton": "Book on WhatsApp",
+    "tapToView": "View details",
+    "whatsIncluded": "What's included",
+    "durationLabel": "Duration:",
+    "fromLabel": "From",
+    "searchPlaceholder": "Search services…",
+    "showing": "Showing",
+    "ofWord": "of",
+    "forWord": "for",
+    "noMatches": "No matches for",
+    "tryAnother": "try another word, or tap All.",
+    "noServicesInCategory": "No services in this category yet — try All.",
+    "tapStripHint": "Tap a strip to open its details & book.",
+    "allLabel": "All"
+  },
+  "layout": {
+    "maxWidth": "1200px",
+    "rails": true,
+    "stripStyle": "list",
+    "popupMaxWidth": "720px",
+    "popupAspect": "3/2"
+  }
+}

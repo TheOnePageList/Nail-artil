@@ -1,0 +1,528 @@
+{
+  "groups": {
+    "Signature & calligraphy": [
+      "Allura",
+      "Great Vibes",
+      "Parisienne",
+      "Sacramento",
+      "Pinyon Script",
+      "Mrs Saint Delafield",
+      "Ballet",
+      "Italianno",
+      "Alex Brush",
+      "Tangerine",
+      "Dancing Script",
+      "Luxurious Script"
+    ],
+    "Handwritten & freehand": [
+      "Caveat",
+      "Caveat Brush",
+      "Shadows Into Light",
+      "Nothing You Could Do",
+      "La Belle Aurore",
+      "Homemade Apple",
+      "Kalam",
+      "Satisfy",
+      "Marck Script",
+      "Handlee",
+      "Patrick Hand"
+    ],
+    "Luxury & editorial": [
+      "Marcellus",
+      "Playfair Display",
+      "Cormorant Garamond",
+      "Cinzel",
+      "Italiana",
+      "Libre Baskerville",
+      "DM Serif Display",
+      "Fraunces",
+      "Prata",
+      "Abril Fatface",
+      "Bodoni Moda",
+      "Gilda Display",
+      "Baskervville",
+      "Bodoni Moda SC",
+      "Lora",
+      "Vidaloka",
+      "Cormorant Infant"
+    ],
+    "Modern & minimal": [
+      "Tenor Sans",
+      "Jost",
+      "Inter",
+      "Montserrat",
+      "Poppins",
+      "Manrope",
+      "Outfit",
+      "Work Sans",
+      "Nunito Sans",
+      "Karla",
+      "DM Sans",
+      "Source Sans 3",
+      "Quicksand",
+      "Raleway",
+      "Josefin Sans",
+      "Mulish",
+      "Urbanist",
+      "Plus Jakarta Sans",
+      "Figtree",
+      "Lexend"
+    ]
+  },
+  "weights": {
+    "Allura": "400",
+    "Great Vibes": "400",
+    "Parisienne": "400",
+    "Sacramento": "400",
+    "Pinyon Script": "400",
+    "Mrs Saint Delafield": "400",
+    "Ballet": "400",
+    "Italianno": "400",
+    "Alex Brush": "400",
+    "Tangerine": "400;700",
+    "Dancing Script": "400;500;600;700",
+    "Luxurious Script": "400",
+    "Caveat": "400;500;600;700",
+    "Caveat Brush": "400",
+    "Shadows Into Light": "400",
+    "Nothing You Could Do": "400",
+    "La Belle Aurore": "400",
+    "Homemade Apple": "400",
+    "Kalam": "400;700",
+    "Satisfy": "400",
+    "Marck Script": "400",
+    "Handlee": "400",
+    "Patrick Hand": "400",
+    "Marcellus": "400",
+    "Playfair Display": "400;500;600;700",
+    "Cormorant Garamond": "400;500;600;700",
+    "Cinzel": "400;500;600;700",
+    "Italiana": "400",
+    "Libre Baskerville": "400;700",
+    "DM Serif Display": "400",
+    "Fraunces": "400;500;600;700",
+    "Prata": "400",
+    "Abril Fatface": "400",
+    "Bodoni Moda": "400;500;600;700",
+    "Gilda Display": "400",
+    "Baskervville": "400",
+    "Bodoni Moda SC": "400",
+    "Lora": "400;500;600;700",
+    "Vidaloka": "400",
+    "Cormorant Infant": "400;500;600;700",
+    "Tenor Sans": "400",
+    "Jost": "400;500;600;700",
+    "Inter": "400;500;600;700",
+    "Montserrat": "400;500;600;700",
+    "Poppins": "400;500;600;700",
+    "Manrope": "400;500;600;700",
+    "Outfit": "400;500;600;700",
+    "Work Sans": "400;500;600;700",
+    "Nunito Sans": "400;500;600;700",
+    "Karla": "400;500;600;700",
+    "DM Sans": "400;500;600;700",
+    "Source Sans 3": "400;500;600;700",
+    "Quicksand": "400;500;600;700",
+    "Raleway": "400;500;600;700",
+    "Josefin Sans": "400;500;600;700",
+    "Mulish": "400;500;600;700",
+    "Urbanist": "400;500;600;700",
+    "Plus Jakarta Sans": "400;500;600;700",
+    "Figtree": "400;500;600;700",
+    "Lexend": "400;500;600;700"
+  },
+  "pairings": [
+    {
+      "name": "Zee — original",
+      "group": "Luxury & editorial",
+      "heading": "Playfair Display",
+      "body": "Quicksand",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "The current salon identity, unchanged."
+    },
+    {
+      "name": "Classic boutique",
+      "group": "Luxury & editorial",
+      "heading": "Marcellus",
+      "body": "Jost",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Quiet, timeless and refined."
+    },
+    {
+      "name": "Soft luxury",
+      "group": "Luxury & editorial",
+      "heading": "Cormorant Garamond",
+      "body": "Jost",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Delicate serif with an airy supporting font."
+    },
+    {
+      "name": "Fashion editorial",
+      "group": "Luxury & editorial",
+      "heading": "Bodoni Moda",
+      "body": "Manrope",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "High contrast, like a beauty magazine."
+    },
+    {
+      "name": "Paris atelier",
+      "group": "Luxury & editorial",
+      "heading": "Italiana",
+      "body": "DM Sans",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Fine lines and clean contemporary text."
+    },
+    {
+      "name": "Modern romance",
+      "group": "Luxury & editorial",
+      "heading": "DM Serif Display",
+      "body": "Lora",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Warm, literary and softly feminine."
+    },
+    {
+      "name": "Heritage luxury",
+      "group": "Luxury & editorial",
+      "heading": "Cinzel",
+      "body": "Montserrat",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Sculptural capitals with precise supporting text."
+    },
+    {
+      "name": "Statement editorial",
+      "group": "Luxury & editorial",
+      "heading": "Abril Fatface",
+      "body": "Inter",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Confident, dramatic display typography."
+    },
+    {
+      "name": "Signature atelier",
+      "group": "Signature & calligraphy",
+      "heading": "Cormorant Garamond",
+      "body": "DM Sans",
+      "brand": "Allura",
+      "hero": "Allura",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 32,
+        "hero": 36
+      },
+      "description": "A graceful, understated handwritten signature."
+    },
+    {
+      "name": "Parisian signature",
+      "group": "Signature & calligraphy",
+      "heading": "Bodoni Moda",
+      "body": "Manrope",
+      "brand": "Parisienne",
+      "hero": "Parisienne",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 30,
+        "hero": 34
+      },
+      "description": "Light, romantic and distinctly boutique."
+    },
+    {
+      "name": "Couture calligraphy",
+      "group": "Signature & calligraphy",
+      "heading": "Playfair Display",
+      "body": "Jost",
+      "brand": "Great Vibes",
+      "hero": "Great Vibes",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 32,
+        "hero": 36
+      },
+      "description": "Ornate calligraphy with clear service headings."
+    },
+    {
+      "name": "Personal signature",
+      "group": "Signature & calligraphy",
+      "heading": "Marcellus",
+      "body": "Quicksand",
+      "brand": "Sacramento",
+      "hero": "Sacramento",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 30,
+        "hero": 36
+      },
+      "description": "Relaxed, flowing and personal."
+    },
+    {
+      "name": "Invitation suite",
+      "group": "Signature & calligraphy",
+      "heading": "Prata",
+      "body": "DM Sans",
+      "brand": "Pinyon Script",
+      "hero": "Pinyon Script",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 32,
+        "hero": 36
+      },
+      "description": "Classic fine-pen formal script."
+    },
+    {
+      "name": "Ink signature",
+      "group": "Signature & calligraphy",
+      "heading": "Gilda Display",
+      "body": "Inter",
+      "brand": "Mrs Saint Delafield",
+      "hero": "Mrs Saint Delafield",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 36,
+        "hero": 40
+      },
+      "description": "Expressive pen strokes and generous white space."
+    },
+    {
+      "name": "Fine flourish",
+      "group": "Signature & calligraphy",
+      "heading": "Baskervville",
+      "body": "Raleway",
+      "brand": "Italianno",
+      "hero": "Italianno",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 34,
+        "hero": 38
+      },
+      "description": "Lightweight sweeping flourishes."
+    },
+    {
+      "name": "Soft calligraphy",
+      "group": "Signature & calligraphy",
+      "heading": "Playfair Display",
+      "body": "Outfit",
+      "brand": "Alex Brush",
+      "hero": "Alex Brush",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 32,
+        "hero": 36
+      },
+      "description": "Soft, generous curves."
+    },
+    {
+      "name": "Modern script",
+      "group": "Signature & calligraphy",
+      "heading": "DM Serif Display",
+      "body": "Poppins",
+      "brand": "Dancing Script",
+      "hero": "Dancing Script",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 29,
+        "hero": 32
+      },
+      "description": "Friendly connected lettering."
+    },
+    {
+      "name": "Handwritten studio",
+      "group": "Handwritten & freehand",
+      "heading": "Fraunces",
+      "body": "Work Sans",
+      "brand": "Caveat",
+      "hero": "Caveat",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 31,
+        "hero": 35
+      },
+      "description": "Informal pen lettering with a polished base."
+    },
+    {
+      "name": "Freehand notes",
+      "group": "Handwritten & freehand",
+      "heading": "Marcellus",
+      "body": "Nunito Sans",
+      "brand": "Nothing You Could Do",
+      "hero": "Nothing You Could Do",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 26,
+        "hero": 29
+      },
+      "description": "An expressive handwritten note."
+    },
+    {
+      "name": "Artist journal",
+      "group": "Handwritten & freehand",
+      "heading": "Cormorant Garamond",
+      "body": "Karla",
+      "brand": "La Belle Aurore",
+      "hero": "La Belle Aurore",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 30,
+        "hero": 34
+      },
+      "description": "Loose, elegant personal handwriting."
+    },
+    {
+      "name": "Playful brush",
+      "group": "Handwritten & freehand",
+      "heading": "DM Serif Display",
+      "body": "Quicksand",
+      "brand": "Satisfy",
+      "hero": "Satisfy",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 29,
+        "hero": 33
+      },
+      "description": "Soft brush lettering, casual but considered."
+    },
+    {
+      "name": "Handmade beauty",
+      "group": "Handwritten & freehand",
+      "heading": "Gilda Display",
+      "body": "Mulish",
+      "brand": "Kalam",
+      "hero": "Kalam",
+      "brandCase": "name",
+      "sizes": {
+        "brand": 27,
+        "hero": 31
+      },
+      "description": "A natural marker-like signature."
+    },
+    {
+      "name": "Quiet minimal",
+      "group": "Modern & minimal",
+      "heading": "Tenor Sans",
+      "body": "Outfit",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Simple, airy and modern."
+    },
+    {
+      "name": "Clean beauty",
+      "group": "Modern & minimal",
+      "heading": "Josefin Sans",
+      "body": "DM Sans",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Geometric headings with comfortable body text."
+    },
+    {
+      "name": "Contemporary luxe",
+      "group": "Modern & minimal",
+      "heading": "Raleway",
+      "body": "Manrope",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Elegant sans serif with modern proportions."
+    },
+    {
+      "name": "Modern character",
+      "group": "Modern & minimal",
+      "heading": "Fraunces",
+      "body": "Work Sans",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Distinctive soft serif balanced by clean text."
+    },
+    {
+      "name": "Warm minimal",
+      "group": "Modern & minimal",
+      "heading": "Quicksand",
+      "body": "Figtree",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "Friendly, rounded and legible."
+    },
+    {
+      "name": "Studio clean",
+      "group": "Modern & minimal",
+      "heading": "Urbanist",
+      "body": "Plus Jakarta Sans",
+      "brand": "",
+      "hero": "",
+      "brandCase": "upper",
+      "sizes": {
+        "brand": 20,
+        "hero": 28
+      },
+      "description": "A polished, contemporary visual identity."
+    }
+  ]
+}

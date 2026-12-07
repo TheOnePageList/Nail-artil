@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <script>/* theme-before-paint */try{document.documentElement.setAttribute('data-theme',(location.pathname.startsWith('/preview/')?'light':localStorage.getItem('theme'))||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Busisiwe Mazibuko - Highveld Nail Artilery</title><meta name="description" content="Good nails, Good mood. Manicure, gel polish, nail art &amp; pedicures in Secunda, Highveld. Book on WhatsApp." /><link rel="icon" type="image/png" href="favicon.png" /><meta property="og:type" content="website" /><meta property="og:title" content="Busisiwe Mazibuko - Highveld Nail Artilery" /><meta property="og:description" content="Good nails, Good mood. Manicure, gel polish, nail art &amp; pedicures in Secunda, Highveld. Book on WhatsApp." /><meta property="og:image" content="slide-flatlay.jpg" />
+  <link rel="stylesheet" href="components/utilities.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Parisienne:wght@400&amp;display=swap">
+  <style>:root {
+  color-scheme: dark;
+  --fs-brand: 35px; --fs-hero: 25px; --fs-section-title: 22px;
+  --fs-card-title: 18px; --fs-card-text: 12px; --fs-card-meta: 12px;
+  --fs-popup-title: 18px; --fs-popup-text: 12px; --fs-button: 10px;
+  --fs-small-print: 10px; --fs-body: 20px;
+  --bg: #757070;
+  --fg: #f6f4f5;
+  --muted: #b4bac0;
+  --line: #4A5058;
+  --hover: #16181C;
+  --chip: #d30d81;
+  --cat: #f40b83;
+  --radius: 10px;
+  --heading-font: "Bodoni Moda", Georgia, serif;
+  --body-font: "Manrope", system-ui, sans-serif;
+  --line-style: none;
+  --line-width: 1px;
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #FFF8F2;
+  --fg: #0F1419;
+  --muted: #4A5A64;
+  --line: #F3D9E2;
+  --hover: #FDEEF4;
+  --chip: #FDEEF4;
+  --cat: #C2185B;
+}
+/* One corner language: everything rounds by the same variable. No !important war. */
+*, *::before, *::after { box-sizing: border-box; border-radius: var(--radius); }
+html, body { margin: 0; padding: 0; }
+body { font-family: var(--body-font); }
+.font-serif, #cards h2, .strip h3, #popup-title { font-family: var(--heading-font); font-weight: 400; letter-spacing: 0.02em; }
+
+/* Shared page column: every section is centred on the SAME max-width, so nothing drifts. */
+.page-col { width: 100%; max-width: 1200px; margin-left: auto; margin-right: auto; }
+
+/* LINES — one style everywhere, from config (solid / dashed / none). */
+header, footer, #about, #cards, #contact { border-color: var(--line); }
+#site-rails { border-left: var(--line-width) var(--line-style) var(--line); border-right: var(--line-width) var(--line-style) var(--line); }
+
+/* HERO — fixed height, images cropped never stretched. */
+#cover-wrap { height: clamp(220px, 32vw, 280px); position: relative; overflow: hidden; }
+.cover-slide { position: absolute; inset: 0; background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important; }
+#hero-tagline { transition: opacity 0.5s ease, transform 0.5s ease; min-height: 3.5rem; }
+
+/* STRIPS (list mode) — one clean row language. Fixed grid: title | pill, then tap | duration | price. */
+.strip-list { display: flex; flex-direction: column; gap: 0; }
+.strip { position: relative; overflow: hidden; padding: 14px 16px; transition: background .25s ease; background: var(--bg); border-bottom: var(--line-width) var(--line-style) var(--line); }
+.strip:last-child { border-bottom: none; }
+.strip.is-hidden { display: none; }
+@keyframes stripIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+.strip.is-shown { animation: stripIn .25s ease both; }
+.strip::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--cat); opacity: .6; }
+.strip:hover { background: var(--hover); }
+.strip h3 { font-size: var(--fs-card-title); line-height: 1.3; margin: 0; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.strip .strip-desc { font-size: var(--fs-card-text); line-height: 1.45; margin-top: 4px; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
+.strip .cat-pill { border: var(--line-width) var(--line-style) var(--line); color: var(--muted); background: transparent; font-size: 9px; padding: 3px 8px; line-height: 1.4; white-space: nowrap; flex: 0 0 auto; }
+.strip .price-chip { border: none; background: transparent; color: var(--fg); }
+.strip-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; }
+.strip-foot { display: grid; grid-template-columns: minmax(0, 1fr) 84px 84px; align-items: center; gap: 12px; margin-top: 10px; padding-top: 10px; border-top: var(--line-width) var(--line-style) var(--line); }
+.strip-foot .strip-tap { font-size: var(--fs-card-meta); line-height: 1.4; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.strip-foot .strip-duration { font-size: var(--fs-card-meta); line-height: 1.4; text-align: center; white-space: nowrap; }
+.strip-foot .price-chip { font-size: 14px; line-height: 1.4; padding: 3px 10px; min-width: 84px; text-align: center; justify-self: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* CARDS mode — a real grid. Every card: SAME image ratio, SAME padding, SAME footer row. Nothing stretches. */
+.strip-list.is-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.strip-list.is-cards .strip { display: flex; flex-direction: column; padding: 0; border: var(--line-width) var(--line-style) var(--line); overflow: hidden; }
+.strip-list.is-cards .strip::before { display: none; }
+.strip-list.is-cards .strip-image { width: 100%; aspect-ratio: 4 / 3; background-size: cover; background-position: center; background-repeat: no-repeat; flex: 0 0 auto; }
+.strip-list.is-cards .strip-body { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; flex: 1 1 auto; min-width: 0; }
+.strip-list.is-cards .strip h3, .strip-list.is-cards .strip .strip-desc { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.strip-list.is-cards .strip-foot { margin-top: auto; }
+
+/* FILTER + SEARCH — pills wrap, search never pushes pills off the row. */
+.filter-bar-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; min-width: 0; }
+.filter-btn { flex: 0 0 auto; white-space: nowrap; }
+.filter-btn:not(.is-active-filter):hover { background: color-mix(in srgb, var(--cat) 16%, transparent) !important; color: var(--cat) !important; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--cat) 45%, transparent); }
+.filter-btn.is-active-filter:hover { background: color-mix(in srgb, var(--cat) 22%, var(--fg)) !important; color: var(--bg) !important; }
+.search-wrap { margin-left: auto; flex: 0 1 220px; min-width: 160px; }
+#strip-search { background: transparent; width: 100%; } #strip-search:focus { outline: none; }
+.search-wrap:focus-within { border-color: var(--cat); box-shadow: 0 0 0 2px color-mix(in srgb, var(--cat) 25%, transparent); }
+.option-btn.is-active { background: var(--cat); color: var(--bg); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.2); }
+
+/* POP-UP — image keeps its ratio, panel never overflows the screen. */
+#popup { transition: opacity .25s ease; }
+/* Title must be allowed to shrink (min-width: 0) or a long title pushes the
+   price off the edge; price never wraps. Close button is a real 40px target. */
+#popup-title { min-width: 0; overflow-wrap: break-word; font-size: var(--fs-popup-title); }
+#popup-price { flex: 0 0 auto; white-space: nowrap; }
+#popup-panel [data-close-popup] { min-width: 40px; min-height: 40px; }
+/* Image area: if the photo fails to load, the panel still shows a chip-coloured
+   block, not a transparent hole with a floating pill + close button. */
+#popup-image { background-color: var(--chip); }
+/* The contact strip at the bottom of the pop-up is the WORDS variant (5 labels).
+   At <=380px it becomes 2 columns — but it must flow ROW-wise (Instagram |
+   Facebook / Book | Price List / Gallery), not column-wise (which stacks 3
+   in the first column and 2 in the second). */
+@media (max-width: 380px) {
+  #popup .grid:has(> a.contact-link.is-words) { grid-auto-flow: row !important; }
+}
+#popup-panel { transition: opacity .25s ease, transform .25s ease; max-width: 720px; width: calc(100% - 32px); }
+#popup.is-closed { opacity: 0; pointer-events: none; visibility: hidden; }
+#popup.is-closed #popup-panel { opacity: 0; transform: translateY(10px) scale(.98); pointer-events: none; }
+#popup.is-open { opacity: 1; pointer-events: auto; visibility: visible; }
+#popup.is-open #popup-panel { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+#popup-image { width: 100%; aspect-ratio: 3/2; background-size: cover; background-position: center; background-repeat: no-repeat; }
+:focus-visible { outline: 2px solid var(--cat); outline-offset: 2px; }
+
+/* THEME TOGGLE */
+#theme-toggle { min-width: 76px; gap: 6px; padding: 0 10px; border: 1px solid var(--cat) !important; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+#theme-toggle .toggle-label { font-size: 10px; letter-spacing: .14em; }
+
+/* MOBILE — one column, duration hides instead of squashing the price. */
+@media (max-width: 639px) {
+  .strip-list.is-cards { grid-template-columns: 1fr; }
+  .strip-foot { grid-template-columns: minmax(0, 1fr) 84px; }
+  .strip-foot .strip-duration { display: none; }
+  .strip .strip-desc { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .search-wrap { margin-left: 0; width: 100%; flex-basis: 100%; }
+}
+
+/* CONTACT LINKS — the REAL wrapper is NOT .contact-links. build.py emits
+   <div class="grid grid-cols-N divide-x ..."> from link-strip.html, so the
+   rules below target that wrapper too (div.grid:has(> a.contact-link)).
+   Why the pasted row looked weird:
+   - Tailwind's grid-cols-4 + divide-x set the columns, but nothing set the
+     ROW HEIGHT or the icon size, so a 18px icon floated in a cell as wide as
+     the container (140px in a popup, 80px on a phone) with dividers far apart.
+   - .contact-link had no height, so the row height was just icon + padding.
+   Fix: the strip owns its height, the cells are exactly equal, the icon is
+   centred at a fixed size, and the divider is drawn once per seam. */
+.contact-links,
+div.grid:has(> a.contact-link) {
+  display: grid !important;
+  width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box;
+  /* Equal cells for ANY count (2, 4, 5...) — beats the Tailwind grid-cols-N
+     class on the same element, so adding/removing a link can never warp it. */
+  grid-template-columns: none !important;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.contact-link {
+  display: grid !important; place-items: center;
+  min-width: 0; min-height: 52px; height: 52px; box-sizing: border-box;
+  padding: 0 !important; /* icon-only: no side padding to throw the centre off */
+  color: var(--muted); text-decoration: none;
+  transition: background .2s ease, color .2s ease;
+}
+.contact-link:hover { background: var(--hover); color: var(--fg); }
+/* One divider per seam, drawn by us — Tailwind's divide-x draws it too, so
+   kill the Tailwind one or the seam goes double-thick / offset. */
+.contact-links > a + a,
+div.grid:has(> a.contact-link) > a + a { border-left: var(--line-width) var(--line-style) var(--line) !important; }
+.contact-links.divide-x > :not([hidden]) ~ :not([hidden]),
+div.grid:has(> a.contact-link).divide-x > :not([hidden]) ~ :not([hidden]) { border-left-width: 0 !important; }
+/* Icon: fixed 22px square, never stretched by the cell. SVG width/height
+   attributes (18) lose to this CSS, which is what we want. */
+.contact-link-icon,
+.contact-link > svg { width: 22px !important; height: 22px !important; flex: 0 0 auto; display: block; }
+/* Word / word+icon variants keep their text layout, but share the row height. */
+.contact-link.is-words, .contact-link.is-both {
+  display: flex !important; align-items: center; justify-content: center; gap: 8px;
+  padding: 0 6px !important; font-size: 12px; font-weight: 500;
+}
+.contact-link.is-words .contact-link-label, .contact-link.is-both .contact-link-label {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0;
+}
+/* Mobile: icon-only strips STAY one row (4 icons fit even at 320px: 4 x 80px).
+   The old rule forced #about/#popup grids to 3 cols, which wrapped a 4-icon
+   row into 3+1 — that lopsided row is part of the "weird" look. */
+@media (max-width: 639px) {
+  #about .grid:has(> a.contact-link.is-icon-only),
+  #popup .grid:has(> a.contact-link.is-icon-only) { grid-template-columns: none !important; }
+  #about .grid:has(> a.contact-link.is-icon-only) > a,
+  #popup .grid:has(> a.contact-link.is-icon-only) > a { min-height: 48px; height: 48px; }
+  .contact-link.is-both .contact-link-label { display: none; } /* tiny screens: both -> icons */
+}
+@media (max-width: 380px) {
+  /* Word strips (5 labels) still wrap to 2 cols on a very small phone. */
+  #about .grid:has(> a.contact-link.is-words),
+  #popup .grid:has(> a.contact-link.is-words) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+
+/* ============ MOBILE (<=639px) — phone-first fixes, appended last so they win ============ */
+@media (max-width: 639px) {
+  /* Never let anything push the page sideways: the #1 cause of the "warped" look. */
+  html, body { overflow-x: hidden; }
+  *, *::before, *::after { min-width: 0; }
+  /* Tighter side padding on a phone: 24px each side was eating 1/6 of a 320px screen. */
+  header > div, footer > div, section > div { padding-left: 16px !important; padding-right: 16px !important; }
+  section > div { padding-top: 32px !important; padding-bottom: 32px !important; }
+  /* HEADER: brand + nav + toggle cannot fit one 360px row (brand ~150 + nav ~180 + toggle 76).
+     Two rows instead: brand + toggle on row 1, nav full-width on row 2. No squeeze, no wrap. */
+  header > div { flex-wrap: wrap; row-gap: 0; padding-top: 12px !important; padding-bottom: 0 !important; }
+  header > div > a { flex: 1 1 auto; }
+  header > div > a span:last-child { letter-spacing: .22em; }
+  header > div > div { order: 3; flex: 1 1 100%; justify-content: space-between; gap: 0; margin-top: 10px; padding: 4px 0; border-top: var(--line-width) var(--line-style) var(--line); }
+  header nav { flex: 1 1 auto; justify-content: space-between; gap: 0; }
+  header nav a { flex: 1 1 0; text-align: center; padding: 10px 2px; font-size: 14px; }
+  /* Toggle: icon only on a phone — the "Dark" word was 76px wide for no reason. */
+  #theme-toggle { min-width: 0; width: 40px; height: 40px; padding: 0; }
+  #theme-toggle .toggle-label { display: none; }
+  /* HERO: shorter on a phone, tagline never forces a horizontal scroll. */
+  #cover-wrap { height: 200px !important; }
+  #hero-tagline { font-size: 15px; line-height: 1.5; }
+  /* FILTERS: pills scroll sideways in one row (never wrap into a ragged block),
+     each at least 40px tall so a thumb can actually hit it. Search gets its own row. */
+  .filter-bar-wrap { flex-direction: column; align-items: stretch; }
+  .filter-bar { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px; }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .filter-btn { padding: 10px 14px !important; font-size: 12px; }
+  .search-wrap { width: 100% !important; flex-basis: auto !important; margin-left: 0; }
+  #strip-search { font-size: 16px; } /* 16px stops iOS zooming in on focus */
+  /* STRIPS: title wraps to 2 lines instead of truncating mid-word; footer is
+     tap + price only (duration already hid) with room to breathe. */
+  .strip { padding: 14px 12px !important; }
+  .strip h3 { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .strip-top { gap: 8px; }
+  .strip .cat-pill { font-size: 8px; padding: 2px 6px; }
+  .strip-foot { grid-template-columns: minmax(0, 1fr) auto !important; gap: 8px; }
+  .strip-foot .price-chip { min-width: 0; padding: 3px 0 3px 8px; }
+  .strip-list.is-cards { grid-template-columns: 1fr; }
+  /* POP-UP: title + price stack instead of squeezing each other; options wrap. */
+  #popup { align-items: flex-end; padding: 0; }
+  #popup-panel { width: 100% !important; max-width: 100% !important; max-height: 92vh; border-left: none; border-right: none; border-bottom: none; }
+  #popup-panel .p-4, #popup-panel .sm\:p-5 { padding: 16px !important; }
+  #popup-panel > div:last-child > div:first-child { flex-direction: column; align-items: flex-start; gap: 4px; }
+  #popup-title { font-size: var(--fs-popup-title); line-height: 1.25; }
+  #popup-options { flex-wrap: wrap; }
+  #popup-options .option-btn { flex: 1 1 30%; min-height: 40px; }
+  #popup-book { min-height: 48px; }
+  /* CONTACT + FOOTER: book button full-width thumb target; footer stacks. */
+  #contact a { width: 100%; min-height: 48px; }
+  footer > div { flex-direction: column; gap: 4px; text-align: center; }
+}
+
+/* PRICED OPTIONS + ADD-ONS (pop-up) */
+.option-btn .opt-price { font-size: 11px; color: var(--muted); font-weight: 400; }
+.option-btn.is-active .opt-price { color: var(--bg); opacity: .85; }
+#popup-addons { display: flex; flex-direction: column; gap: 0; border: var(--line-width) var(--line-style) var(--line); }
+.addon-row { display: grid; grid-template-columns: 20px minmax(0,1fr) auto; align-items: start; gap: 10px; padding: 11px 12px; cursor: pointer; min-height: 44px; }
+.addon-row + .addon-row { border-top: var(--line-width) var(--line-style) var(--line); }
+.addon-row:hover { background: var(--hover); }
+.addon-row input { position: absolute; opacity: 0; pointer-events: none; }
+.addon-box { width: 18px; height: 18px; margin-top: 1px; border: var(--line-width) var(--line-style) var(--line); background: var(--bg); display: grid; place-items: center; font-size: 13px; line-height: 1; color: var(--bg); flex: 0 0 auto; }
+.addon-row input:checked + .addon-box { background: var(--cat); border-color: var(--cat); }
+.addon-row input:checked + .addon-box::after { content: "✓"; }
+.addon-row input:focus-visible + .addon-box { outline: 2px solid var(--cat); outline-offset: 2px; }
+.addon-label { font-size: 14px; line-height: 1.4; min-width: 0; }
+.addon-desc { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.addon-price { font-size: 13px; white-space: nowrap; color: var(--muted); }
+#popup-total-row { font-variant-numeric: tabular-nums; }
+@media (max-width: 639px) { .addon-row { padding: 12px; } }
+/* DISCLAIMER (small print) + DOWNLOAD QUOTE button (pop-up) */
+.popup-disclaimer { font-size: var(--fs-small-print); line-height: 1.6; color: var(--muted); margin: 0; }
+.popup-quote-btn { font-size: var(--fs-button); margin-top: 16px; width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: center; gap: 8px; border: var(--line-width) var(--line-style) var(--line); background: transparent; color: var(--fg); font-size: 13px; font-weight: 600; letter-spacing: .02em; cursor: pointer; transition: background .2s ease, color .2s ease; }
+.popup-quote-btn:hover { background: var(--hover); }
+.popup-quote-btn:focus-visible { outline: 2px solid var(--cat); outline-offset: 2px; }
+.popup-ref-row { margin-top: 12px; font-size: 12px; color: var(--muted); }
+.popup-ref-row #popup-ref { color: var(--fg); font-weight: 600; font-variant-numeric: tabular-nums; }
+/* APPOINTMENT SCHEDULER + HOW-BOOKING-WORKS (pop-up card) */
+.popup-schedule { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.popup-schedule-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.popup-schedule-field input, .popup-schedule-field select { min-height: 44px; padding: 10px 12px; border: var(--line-width) var(--line-style) var(--line); background: var(--bg); color: var(--fg); font: inherit; font-size: 14px; }
+.popup-schedule-field input:focus, .popup-schedule-field select:focus { outline: 2px solid var(--cat); outline-offset: 0; }
+.popup-appt-note { font-size: 11px; line-height: 1.5; color: var(--muted); margin: 6px 0 0; }
+.popup-howto { margin-top: 4px; border-top: var(--line-width) var(--line-style) var(--line); padding-top: 2px; }
+.popup-howto-list { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.6; }
+.popup-howto-list li + li { margin-top: 4px; }
+.popup-howto-note { font-size: 11px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
+@media (max-width: 420px) { .popup-schedule { grid-template-columns: 1fr; } }
+
+/* ============ POP-UP CARD — fields that blend in + room to breathe ============ */
+/* WHY THE DATE/TIME FIELDS LOOKED WHITE: they are native browser controls.
+   Without color-scheme (added above) the browser paints them with its own
+   light face no matter what the page does. The select also drew the OS grey
+   button. Below, the fields use the site's own chip colour, the site's
+   text colour, and a custom chevron — so they read as part of the card. */
+.popup-schedule-field input, .popup-schedule-field select {
+  background: var(--chip);
+  color: var(--fg);
+  border: var(--line-width) var(--line-style) var(--line);
+  min-height: 48px;
+  padding: 12px 14px;
+  color-scheme: dark;
+}
+[data-theme="light"] .popup-schedule-field input, [data-theme="light"] .popup-schedule-field select { color-scheme: light; }
+.popup-schedule-field input::-webkit-datetime-edit, .popup-schedule-field input::-webkit-datetime-edit-fields-wrapper { color: var(--fg); }
+.popup-schedule-field input::-webkit-calendar-picker-indicator { cursor: pointer; opacity: .7; }
+:root .popup-schedule-field input::-webkit-calendar-picker-indicator { filter: invert(0.75) sepia(0.3) saturate(3) hue-rotate(-15deg); }
+[data-theme="light"] .popup-schedule-field input::-webkit-calendar-picker-indicator { filter: none; }
+.popup-schedule-field select {
+  appearance: none; -webkit-appearance: none;
+  padding-right: 38px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23B9A27A' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center;
+  cursor: pointer;
+}
+.popup-schedule-field select option { background: var(--bg); color: var(--fg); }
+.popup-schedule-field input::placeholder { color: var(--muted); }
+
+/* CARD RHYTHM — one consistent spacing language inside the pop-up, beating
+   the scattered Tailwind mt-4 / mt-5 utilities that made it feel cramped. */
+#popup-panel > div.p-4, #popup-panel > div.sm\:p-5 { padding: 28px !important; }
+#popup-panel #popup-title { line-height: 1.25; }
+#popup-panel #popup-desc { margin-top: 12px !important; line-height: 1.7 !important; }
+#popup-panel #popup-desc + p { margin-top: 10px !important; }
+#popup-panel #popup-options { margin-top: 20px !important; gap: 8px !important; padding: 6px !important; }
+#popup-panel #popup-options .option-btn { min-height: 46px; padding: 12px 10px; }
+#popup-panel h4 { margin: 28px 0 12px !important; }
+#popup-panel #popup-includes { display: flex; flex-direction: column; gap: 10px; }
+#popup-panel #popup-includes li { line-height: 1.6; }
+#popup-panel #popup-book { margin-top: 24px !important; min-height: 52px; }
+#popup-schedule-wrap { margin-top: 28px; }
+.popup-schedule { gap: 12px; }
+.popup-schedule-field { gap: 6px; }
+.popup-appt-note { margin-top: 10px; }
+#popup-addons-wrap { margin-top: 28px; }
+.addon-row { padding: 14px; gap: 12px; }
+.addon-label { line-height: 1.5; }
+.addon-desc { margin-top: 4px; line-height: 1.5; }
+#popup-total-row { margin-top: 28px !important; padding-top: 16px !important; }
+.popup-ref-row { margin-top: 14px; }
+.popup-disclaimer { line-height: 1.7 !important; }
+.popup-quote-btn { margin-top: 24px !important; min-height: 52px; }
+.popup-howto { margin-top: 28px !important; padding-top: 20px !important; }
+.popup-howto-list { line-height: 1.7 !important; }
+.popup-howto-list li + li { margin-top: 10px !important; }
+.popup-howto-note { margin-top: 12px !important; }
+@media (max-width: 639px) {
+  #popup-panel > div.p-4, #popup-panel > div.sm\:p-5 { padding: 20px !important; }
+  #popup-panel h4 { margin: 22px 0 10px !important; }
+  #popup-schedule-wrap, #popup-addons-wrap, #popup-total-row, .popup-howto { margin-top: 22px !important; }
+  .popup-schedule { grid-template-columns: 1fr; }
+}
+
+/* FONT SIZES — every size comes from config fontSizes / textSizes. */
+#hero-tagline { font-size: var(--fs-hero); }
+#popup-desc { font-size: var(--fs-popup-text); line-height: 1.7; }
+#popup-duration { font-size: var(--fs-card-meta); }
+#popup-includes { font-size: var(--fs-popup-text); }
+#popup-book { font-size: var(--fs-button); }
+#cards h2, #contact h2, #about h2 { font-size: var(--fs-section-title); }
+#contact p, #about p { font-size: var(--fs-body); }
+header .font-serif { font-size: var(--fs-brand); }
+.addon-label { font-size: var(--fs-popup-text); }
+.addon-desc { font-size: var(--fs-small-print); }
+.addon-price { font-size: var(--fs-popup-text); }
+
+/* Studio v2 — shared typography and responsive geometry */
+body { font-size: var(--fs-body); line-height: 1.55; background: var(--bg); color: var(--fg); }
+.page-col { min-width: 0; }
+header > div { gap: 18px; flex-wrap: wrap; }
+header .brand-name { font-size: var(--fs-brand); line-height: 1.2; letter-spacing: .12em; overflow-wrap: anywhere; }
+header .brand-subtitle { font-size: var(--fs-small-print); line-height: 1.4; letter-spacing: .14em; }
+header > div > a > span:first-child { font-size: 20px; flex: 0 0 36px; }
+header nav a { font-size: var(--fs-body); }
+#hero-tagline { line-height: 1.35; overflow-wrap: anywhere; min-height: 0; }
+#cover-wrap { height: clamp(220px, 32vw, 280px) !important; }
+#cards h2, #contact h2 { line-height: 1.25; overflow-wrap: anywhere; }
+.strip-top { align-items: start; }
+.strip h3, .strip .strip-desc { white-space: normal; overflow-wrap: anywhere; }
+.strip .cat-pill { font-size: var(--fs-small-print); letter-spacing: .035em; white-space: normal; text-align: right; max-width: 12em; }
+.strip-foot { grid-template-columns: minmax(0,1fr) minmax(0,auto) minmax(0,auto); }
+.strip-foot .price-chip { font-size: var(--fs-card-title); min-width: 0; white-space: normal; text-align: right; }
+.strip-foot .strip-tap { white-space: normal; }
+.strip-foot .strip-duration { white-space: normal; }
+.strip-list.is-cards { border: 0; }
+.strip-list.is-cards .strip { padding: 0 !important; }
+.strip-list.is-cards .strip-image { display: block; object-fit: cover; }
+.strip-list.is-cards .strip-top { grid-template-columns: minmax(0,1fr); gap: 5px; }
+.strip-list.is-cards .cat-pill { justify-self: start; }
+.strip-list.is-cards .strip.is-hidden, .strip.is-hidden { display: none !important; }
+.popup-width { max-width: 720px; }
+.popup-photo { aspect-ratio: 3/2; }
+#popup-image { height: 100%; aspect-ratio: auto; }
+#popup-panel h4 { font-size: var(--fs-small-print); }
+#popup-panel .option-btn, #popup-panel .popup-quote-btn, #contact a, #popup-book { font-size: var(--fs-button); }
+#popup-panel .popup-howto-list { font-size: var(--fs-popup-text); }
+#popup-panel .popup-appt-note, #popup-panel .popup-howto-note, footer { font-size: var(--fs-small-print); }
+#popup-panel .popup-schedule-field, #filter-count, #cards > div > p { font-size: var(--fs-card-meta); }
+#popup-price, #popup-total { overflow-wrap: anywhere; }
+.contact-detail:empty { display: none; }
+.contact-detail { margin-top: 8px; }
+.contact-links, div.grid:has(> a.contact-link) { grid-template-columns: repeat(auto-fit,minmax(min(100%, 110px),1fr)) !important; grid-auto-flow: row; grid-auto-columns: auto; }
+.contact-link.is-both .contact-link-label { display: inline; white-space: normal; text-align: center; }
+.contact-link.is-both { min-height: 48px; height: auto; }
+.contact-link.is-words .contact-link-label { white-space: normal; text-align: center; }
+#prev-slide::after, #next-slide::after { color: white; font-size: 28px; text-shadow: 0 1px 5px #000; }
+#prev-slide::after { content: '‹'; } #next-slide::after { content: '›'; }
+@media(max-width:639px) {
+  header > div { gap: 0; }
+  header > div > div { gap: 8px; }
+  header nav { flex-wrap: wrap; }
+  header nav a { flex: 1 0 auto; }
+  .strip-foot { grid-template-columns: minmax(0,1fr) auto !important; }
+  .strip-foot .strip-duration { display: block; grid-column: 1; grid-row: 2; text-align: left; }
+  .strip-foot .price-chip { grid-column: 2; grid-row: 1 / span 2; }
+  .strip .cat-pill { max-width: 10em; }
+  .strip-list.is-cards .strip-foot { margin-top: auto; }
+  #popup-panel { max-width: min(100%,720px) !important; }
+}
+@media(prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+/* Options remain readable with long labels and large Studio font sizes. */
+#popup-options { display: flex; flex-wrap: wrap; gap: 6px; }
+#popup-options .option-btn { flex: 1 1 145px; min-width: 0; flex-direction: column; gap: 3px; padding: 10px 8px; overflow-wrap: anywhere; line-height: 1.35; }
+#popup-options .opt-price { white-space: nowrap; }
+@media(max-width:639px) { #popup-options .option-btn { flex: 1 1 42%; } }
+
+/* Responsive editorial finish. Shared design tokens remain the source of truth.
+   Keep this layer separate so future component variants can replace it. */
+:root { --page-gutter: clamp(18px, 5vw, 32px); --section-space: clamp(30px, 6vw, 56px); }
+header > .page-col, footer > .page-col, section > .page-col { padding-inline: var(--page-gutter) !important; }
+#hero > .page-col, #cards > .page-col, #contact > .page-col { padding-block: var(--section-space) !important; }
+#site-rails { border-radius: 0; }
+#hero-tagline { font-family: var(--heading-font); color: var(--fg); font-weight: 400; letter-spacing: -.015em; text-wrap: balance; }
+#hero .hero-caption { width: 100%; text-align: center; align-items: center; margin-top: 22px; }
+.hero-location { color: var(--muted); font-size: var(--fs-small-print); letter-spacing: .09em; line-height: 1.5; text-align: center; }
+.hero-location > span:first-child { display: none; }
+#cover-wrap { border: 0; isolation: isolate; }
+#cover-wrap .hero-shade { background: linear-gradient(0deg,rgba(0,0,0,.20),transparent 30%); }
+#prev-slide, #next-slide { background: none; width: 44px; height: 44px; top: 50%; bottom: auto; transform: translateY(-50%); padding: 0; justify-content: center; background-color: rgba(0,0,0,.25); border-radius: 50%; }
+#prev-slide { left: 10px; } #next-slide { right: 10px; }
+#prev-slide > span, #next-slide > span { display: none; }
+#prev-slide::after, #next-slide::after { font-size: 26px; line-height: 1; text-shadow: none; }
+#prev-slide:hover, #next-slide:hover { background-color: rgba(0,0,0,.45); }
+#cover-wrap .hero-pagination { gap: 0; bottom: 4px; }
+#cover-wrap .cover-dot { width: 30px; height: 36px; background: transparent; display: grid; place-items: center; }
+#cover-wrap .cover-dot::after { content: ''; width: 15px; height: 2px; background: rgba(255,255,255,.55); border-radius: 2px; }
+#cover-wrap .cover-dot[aria-current=true]::after { background: white; width: 23px; }
+#hero-tagline { transition: opacity .35s ease; }
+.filter-bar { border: 0; background: transparent; padding: 0; gap: 6px; }
+.filter-btn { border: 1px solid transparent; min-height: 44px; font-size: var(--fs-card-meta); line-height: 1.3; padding: 8px 13px !important; border-radius: var(--radius); }
+.filter-btn > span[style] { display: none !important; }
+.filter-btn.is-active-filter { background: var(--fg) !important; color: var(--bg) !important; box-shadow: none; }
+.filter-btn:not(.is-active-filter) { border-color: var(--line); }
+.search-wrap { min-height: 46px; background: transparent; }
+#strip-search { min-height: 42px; font-size: max(16px,var(--fs-card-meta)); }
+#search-clear { min-width: 40px; min-height: 40px; }
+.strip-list { border: 0; overflow: visible; }
+.strip { border-bottom: var(--line-width) var(--line-style) var(--line); }
+.strip::before { display: none; }
+.strip .cat-pill { border: 0; padding: 0; color: var(--muted) !important; font-size: var(--fs-small-print); letter-spacing: .06em; font-weight: 600; }
+.strip h3 { line-height: 1.3; }
+.strip .strip-desc { line-height: 1.65; }
+.strip-foot { border: 0; padding-top: 0; }
+.strip-foot .strip-tap { color: var(--cat); }
+.strip-foot .strip-arrow { opacity: .85; }
+.strip-foot .price-chip { color: var(--fg); padding: 0; font-weight: 600; }
+.strip.is-shown { animation: none; }
+#cards .service-hint { display: none; } /* The explicit View details action makes the instruction redundant. */
+#cards .section-heading { margin-bottom: 22px; }
+#about > .page-col { padding-block: 8px !important; }
+#about .contact-links, #popup .contact-links { border: 0; }
+#about .contact-link, #popup .contact-link { color: var(--muted) !important; border: 0 !important; }
+#about .contact-link:hover, #popup .contact-link:hover { color: var(--cat) !important; background: transparent; }
+#theme-toggle { border-color: var(--line) !important; background: transparent; box-shadow: none; }
+#theme-toggle:hover { background: var(--hover); }
+#contact .booking-action, #popup-book { background: var(--cat); color: var(--bg); min-height: 50px; }
+#popup-panel { overscroll-behavior: contain; }
+#popup-panel #popup-options { background: transparent; border: 0; padding: 0 !important; }
+#popup-panel .option-btn { border: 1px solid var(--line); box-shadow: none; }
+#popup-panel .option-btn.is-active { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+#popup-panel .option-btn.is-active .opt-price { color: var(--bg); }
+#popup-panel #popup-options .opt-price { font-size: var(--fs-card-meta); }
+#popup-panel .popup-schedule-field input, #popup-panel .popup-schedule-field select { font-size: max(16px,var(--fs-popup-text)); background-color: var(--bg); width: 100%; }
+#popup-panel .popup-schedule-field input::-webkit-calendar-picker-indicator { filter: none; }
+#popup-panel .popup-quote-btn { background: transparent; color: var(--fg); }
+#popup-panel .popup-heading { line-height: 1.3; }
+#popup-panel .popup-photo { position: relative; }
+#popup-panel h4 { letter-spacing: .09em; font-weight: 600; }
+#popup-panel #popup-total { font-size: var(--fs-popup-title); font-family: var(--heading-font); font-weight: 400; }
+#popup-panel #popup-pill { border: 0; }
+#popup-panel .popup-price-label { color: var(--muted); font-size: var(--fs-card-meta); }
+#popup-panel #popup-price { color: var(--fg); }
+#popup-panel .popup-book-actions { margin-top: 0; }
+@media (max-width: 760px) { #site-rails { display: none; } }
+@media (max-width: 639px) {
+  /* Real reflow: brand and theme control share the first row, navigation the second. */
+  header > .page-col { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 10px 12px; padding-block: 16px 0 !important; }
+  header > .page-col > a { grid-column: 1; grid-row: 1; min-width: 0; align-self: center; }
+  header > .page-col > a > span:first-child { width: 40px; height: 40px; flex-basis: 40px; border-color: var(--line); color: var(--cat); }
+  header > .page-col > a > span:last-child { letter-spacing: normal; min-width: 0; }
+  header .brand-name { letter-spacing: .10em; overflow-wrap: anywhere; }
+  header .brand-subtitle { letter-spacing: .12em; }
+  header > .page-col > div { display: contents; }
+  header nav { grid-column: 1 / -1; grid-row: 2; border-top: var(--line-width) var(--line-style) var(--line); justify-content: space-between; gap: 6px; }
+  header nav:empty { display: none; }
+  header nav a { flex: 1 1 auto; min-height: 46px; display: grid; place-items: center; padding: 8px 2px; font-size: var(--fs-card-meta); }
+  #theme-toggle { grid-column: 2; grid-row: 1; width: 44px; height: 44px; border-radius: 50%; }
+  #hero > .page-col { padding-top: 24px !important; }
+  #hero .hero-caption { margin-top: 20px; }
+  #hero-tagline { min-height: 0; line-height: 1.25; }
+  #cover-wrap { height: min(clamp(220px, 32vw, 280px), calc((100vw - 2 * var(--page-gutter)) * .85)) !important; max-height: none; }
+  #about > .page-col { padding-block: 6px !important; }
+  #about .contact-links, #popup .contact-links { grid-template-columns: repeat(auto-fit,minmax(min(100%,74px),1fr)) !important; grid-auto-flow: row; gap: 4px; }
+  #about .contact-link.is-both, #popup .contact-link.is-both { flex-direction: column; gap: 5px; padding: 8px 2px !important; min-height: 62px; }
+  #about .contact-link.is-both .contact-link-label, #popup .contact-link.is-both .contact-link-label { font-size: var(--fs-small-print); display: inline; line-height: 1.3; overflow-wrap: anywhere; }
+  #about .contact-link-icon, #popup .contact-link-icon, #about .contact-link > svg, #popup .contact-link > svg { width: 19px !important; height: 19px !important; }
+  #cards .section-heading { margin-bottom: 18px; }
+  .filter-bar-wrap { gap: 10px; }
+  .filter-bar { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); overflow: visible; gap: 6px; }
+  .filter-btn { white-space: normal; min-height: 46px; padding: 8px 6px !important; }
+  .search-wrap { margin-top: 2px; }
+  #filter-count { margin-top: 15px; }
+  #cards .strip-list { margin-top: 8px; }
+  .strip-list:not(.is-cards) .strip { padding: 20px 0 !important; display: grid; grid-template-columns: minmax(0,1fr) auto; column-gap: 14px; row-gap: 7px; align-items: start; }
+  .strip-list:not(.is-cards) .strip-top { display: contents; }
+  .strip-list:not(.is-cards) .strip h3 { grid-column: 1; grid-row: 2; display: block; overflow: visible; }
+  .strip-list:not(.is-cards) .cat-pill { grid-column: 1 / -1; grid-row: 1; justify-self: start; text-align: left; max-width: none; }
+  .strip-list:not(.is-cards) .strip-desc { grid-column: 1 / -1; grid-row: 3; margin: 0; display: block; overflow: visible; }
+  .strip-list:not(.is-cards) .strip-foot { display: contents; }
+  .strip-list:not(.is-cards) .price-chip { grid-column: 2; grid-row: 2; padding: 0; align-self: start; text-align: right; max-width: 120px; }
+  .strip-list:not(.is-cards) .strip-duration { grid-column: 1; grid-row: 4; align-self: center; text-align: left; }
+  .strip-list:not(.is-cards) .strip-tap { grid-column: 2; grid-row: 4; align-self: center; justify-self: end; justify-content: flex-end; text-align: right; }
+  .strip-list.is-cards { gap: 20px; }
+  .strip-list.is-cards .strip-body { padding: 18px; gap: 8px; }
+  .strip-list.is-cards .strip h3, .strip-list.is-cards .strip-desc { display: block; overflow: visible; }
+  .strip-list.is-cards .strip-foot { margin-top: 10px; grid-template-columns: minmax(0,1fr) auto !important; gap: 6px 10px; }
+  .strip-list.is-cards .strip-duration { grid-row: 1; }
+  .strip-list.is-cards .strip-tap { grid-row: 2; }
+  #popup { align-items: flex-end; }
+  #popup-panel { max-height: 94vh; max-height: 94dvh; border-radius: max(16px,var(--radius)) max(16px,var(--radius)) 0 0; padding-bottom: env(safe-area-inset-bottom,0px); }
+  #popup-panel > div.p-4 { padding: var(--page-gutter) !important; }
+  #popup-panel > div:last-child > div:first-child { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+  #popup-panel .popup-heading { flex: 1 1 160px; }
+  #popup-panel .popup-price-label { flex: 0 0 auto; }
+  #popup-panel [data-close-popup] { width: 44px; height: 44px; border: 0; border-radius: 50%; }
+  #popup-panel .option-btn { flex-basis: 130px; min-height: 50px; }
+  #popup-panel .addon-row { grid-template-columns: 20px minmax(0,1fr) auto; padding: 12px 10px; gap: 8px; }
+  #popup-panel .popup-howto-list { padding-left: 20px; }
+  footer > .page-col { gap: 8px; padding-block: 24px; }
+}
+@media (min-width: 480px) and (max-width: 639px) { .filter-bar { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+@media (prefers-reduced-motion: reduce) { #hero-tagline { transition: none; } }
+/* Quiet category navigation: use typography and a single underline rather than
+   a second set of boxed CTAs. The booking button remains the visual priority. */
+.filter-bar { gap: 4px 10px; }
+.filter-btn, .filter-btn:not(.is-active-filter) { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+.filter-btn.is-active-filter { background: transparent !important; color: var(--fg) !important; border-bottom: 2px solid var(--cat); font-weight: 650; }
+.filter-btn:not(.is-active-filter):hover, .filter-btn.is-active-filter:hover { background: transparent !important; color: var(--cat) !important; box-shadow: none; }
+@media (max-width:639px) {
+  .filter-bar { gap: 2px 12px; }
+  .filter-btn { min-height: 44px; }
+  #cover-wrap .hero-pagination { bottom: 2px; }
+  #cover-wrap .cover-dot { height: 44px; }
+}
+
+/* Stable reflow contract: theme changes never alter geometry; text gets room
+   before columns shrink. No global horizontal clipping to conceal mistakes. */
+html, body { overflow-x: visible; }
+html { scrollbar-gutter: stable; }
+.page-col, .strip, .strip-body, .strip-top, .strip-foot, .filter-bar, .search-wrap,
+#popup-panel, #popup-panel > div, .popup-schedule-field, .addon-label { min-inline-size: 0; }
+header .brand-subtitle, header nav a, .filter-btn, .cat-pill, .strip-duration,
+.strip-tap, .price-chip, .addon-label, .addon-price, .contact-link-label,
+#popup-title, #popup-desc, #popup-includes, #popup-total, .popup-disclaimer,
+#filter-count, #filter-empty, footer span, #contact p, .booking-action,
+.popup-quote-btn, #popup-book { overflow-wrap: anywhere; }
+.strip h3, .strip .strip-desc, .strip-list.is-cards .strip h3,
+.strip-list.is-cards .strip .strip-desc { display: block; overflow: visible; -webkit-line-clamp: unset; }
+.strip .strip-tap { overflow: visible; }
+.strip-arrow, .booking-action svg, #popup-book svg { flex-shrink: 0; }
+.filter-btn { max-width: 100%; white-space: normal; }
+#strip-search { flex: 1 1 0; min-width: 0; width: auto; }
+#search-clear { flex: 0 0 40px; }
+#popup-panel { max-height: 92vh; max-height: 92dvh; overflow-y: auto; scrollbar-gutter: stable; }
+#popup-panel .popup-price-label, #popup-price, #popup-panel .opt-price, .addon-price { white-space: normal; overflow-wrap: anywhere; }
+#popup-panel > div:last-child > div:first-child, #popup-total-row { flex-wrap: wrap; }
+#popup-panel .popup-heading { flex: 1 1 12rem; }
+#popup-panel .popup-price-label { max-width: 100%; }
+#popup-panel #popup-pill { max-width: calc(100% - 72px); white-space: normal; }
+#popup-panel .popup-schedule { grid-template-columns: repeat(auto-fit,minmax(min(100%,180px),1fr)); }
+#popup-panel .popup-schedule-field input, #popup-panel .popup-schedule-field select { min-width: 0; max-width: 100%; }
+#popup-panel .option-btn { flex: 1 1 140px; }
+#popup-panel .option-btn > span { max-width: 100%; overflow-wrap: anywhere; }
+#popup-panel .addon-row { grid-template-columns: 20px minmax(0,1fr) minmax(0,auto); }
+.contact-link.is-words, .contact-link.is-both { height: auto; min-height: 52px; }
+.contact-link-label { overflow: visible !important; text-overflow: clip !important; white-space: normal !important; }
+#theme-toggle { transition: background-color .18s,color .18s,border-color .18s; }
+@media(max-width:639px){
+  html { scrollbar-gutter: auto; }
+  #popup-panel { max-height: 94vh; max-height: 94dvh; scrollbar-gutter: auto; }
+  header nav { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,76px),1fr)); }
+  header nav a { min-width: 0; }
+  .strip-list:not(.is-cards) .strip { grid-template-columns: minmax(0,1fr) minmax(0,auto); }
+  .strip-list:not(.is-cards) .price-chip { grid-row: 2; max-width: min(110px,32vw); }
+  .strip-list:not(.is-cards) .cat-pill { max-width: 100%; }
+  .strip-list.is-cards .strip-foot { grid-template-columns: minmax(0,1fr) minmax(0,auto) !important; }
+  .strip-list.is-cards .price-chip { max-width: min(110px,32vw); }
+  #popup-panel .popup-heading { flex-basis: 100%; }
+  #popup-panel .popup-price-label { flex-basis: 100%; }
+}
+@media(max-width:359px){
+  .strip-list:not(.is-cards) .strip h3 { grid-column: 1 / -1; }
+  .strip-list:not(.is-cards) .price-chip { grid-column: 1 / -1; grid-row: 3; text-align: left; justify-self: start; max-width: 100%; }
+  .strip-list:not(.is-cards) .strip-desc { grid-row: 4; }
+  .strip-list:not(.is-cards) .strip-duration, .strip-list:not(.is-cards) .strip-tap { grid-row: 5; }
+  #popup-panel .addon-row { grid-template-columns: 20px minmax(0,1fr); }
+  #popup-panel .addon-price { grid-column: 2; }
+}
+
+/* Role-specific typography. Script accents never need to affect booking copy. */
+:root {
+  --brand-font: "Parisienne", var(--heading-font);
+  --hero-font: "Parisienne", var(--heading-font);
+  --brand-tracking: 0em;
+  --brand-leading: 1.45;
+  --hero-leading: 1.5;
+}
+header .brand-name { font-family: var(--brand-font); letter-spacing: var(--brand-tracking); line-height: var(--brand-leading); font-weight: 400; white-space: normal; overflow-wrap: anywhere; }
+#hero-tagline { font-family: var(--hero-font); line-height: var(--hero-leading); overflow-wrap: anywhere; white-space: normal; }
+#popup-panel #popup-total { font-family: var(--body-font); font-variant-numeric: tabular-nums; }
+@media(max-width:639px) {
+  header .brand-name { letter-spacing: min(var(--brand-tracking), .10em); }
+  #hero-tagline { line-height: max(1.25, var(--hero-leading)); }
+}
+
+/* Contact, service and booking component finish. Geometry is theme-independent.
+   Only surfaces inherit corner tokens; text and inline icons do not. */
+#about .contact-links, #popup .contact-links {
+  display:flex !important; flex-wrap:wrap; justify-content:center; align-items:stretch;
+  gap:6px; padding:8px 0; width:100%; min-width:0;
+}
+#about .contact-links .contact-link, #popup .contact-links .contact-link {
+  display:flex !important; flex-direction:row; align-items:center; justify-content:center;
+  border:0 !important; height:auto; min-height:48px; min-width:0; max-width:100%;
+  padding:9px 12px !important; gap:8px; border-radius:var(--radius); text-align:center;
+  color:var(--fg) !important; font-size:var(--fs-card-meta); line-height:1.35;
+}
+#about .contact-links .contact-link.is-icon-only, #popup .contact-links .contact-link.is-icon-only {
+  flex:0 0 48px; width:48px; min-width:48px; padding:0 !important;
+}
+#about .contact-links .contact-link.is-both, #popup .contact-links .contact-link.is-both,
+#about .contact-links .contact-link.is-words, #popup .contact-links .contact-link.is-words { flex:1 1 105px; }
+#about .contact-links .contact-link:hover, #popup .contact-links .contact-link:hover { background:var(--hover); color:var(--cat) !important; }
+#about .contact-links .contact-link:focus-visible, #popup .contact-links .contact-link:focus-visible,
+.strip:focus-visible { outline:2px solid var(--cat); outline-offset:2px; }
+#about .contact-links .contact-link-icon, #popup .contact-links .contact-link-icon { width:22px !important; height:22px !important; flex:0 0 22px; border-radius:0; color:var(--fg); }
+.contact-links[data-icon-color="accent"] .contact-link > svg { color:var(--cat) !important; }
+.contact-links[data-icon-color="mono"] .contact-link > svg { color:var(--fg) !important; }
+.contact-links[data-icon-color="custom"] .contact-link > svg { color:var(--link-custom,var(--fg)) !important; }
+.contact-links[data-icon-color="original"] .contact-link[data-icon="whatsapp"] > svg { color:#128C48 !important; }
+.contact-links[data-icon-color="original"] .contact-link[data-icon="instagram"] > svg { color:#C13584 !important; }
+.contact-links[data-icon-color="original"] .contact-link[data-icon="facebook"] > svg { color:#1877F2 !important; }
+.contact-links[data-icon-color="original"] .contact-link[data-icon="tiktok"] > svg { color:#161823 !important; }
+html[data-theme="dark"] .contact-links[data-icon-color="original"] .contact-link[data-icon="whatsapp"] > svg { color:#25D366 !important; }
+html[data-theme="dark"] .contact-links[data-icon-color="original"] .contact-link[data-icon="instagram"] > svg { color:#F080BD !important; }
+html[data-theme="dark"] .contact-links[data-icon-color="original"] .contact-link[data-icon="facebook"] > svg { color:#70A9FF !important; }
+html[data-theme="dark"] .contact-links[data-icon-color="original"] .contact-link[data-icon="tiktok"] > svg { color:#F5F5F5 !important; }
+.contact-link-label { min-width:0; max-width:100%; overflow-wrap:anywhere; }
+/* Gallery uses the site's existing photographs and never needs an external URL. */
+#gallery { border-top:1px solid var(--line); scroll-margin-top:16px; }
+.gallery-inner { padding:var(--section-space) var(--page-gutter) !important; }
+.gallery-inner h2 { font:400 var(--fs-section-title)/1.3 var(--heading-font); margin:0 0 8px; }
+.gallery-inner > p { color:var(--muted); margin:0 0 20px; }
+.gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); gap:16px; }
+.gallery-grid figure { margin:0; min-width:0; }
+.gallery-grid img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--radius); }
+.gallery-grid figcaption { font-size:var(--fs-card-meta); color:var(--muted); margin-top:8px; overflow-wrap:anywhere; }
+/* A single reflow contract for list and image cards. Explicit areas avoid
+   inherited fixed columns, clamping and overlap at narrow widths. */
+#cards .strip-list { border:0; gap:12px; overflow:visible; }
+#cards .strip-list:not(.is-cards) .strip, #cards .strip-list.is-cards .strip-body {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,auto);
+  grid-template-areas:'category category' 'title price' 'description description' 'duration action';
+  grid-template-rows:auto auto 1fr auto; align-items:start; gap:8px 16px;
+  padding:clamp(16px,3vw,24px) !important; min-width:0;
+}
+#cards .strip-list:not(.is-cards) .strip { border:1px solid var(--line); border-radius:var(--radius); overflow:visible; }
+#cards .strip-list.is-cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+#cards .strip-list.is-cards .strip { border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; min-width:0; }
+#cards .strip-list.is-cards .strip-image { border-radius:0; }
+#cards .strip-list.is-cards .strip-body { flex:1; border-radius:0; }
+#cards .strip .strip-top,#cards .strip .strip-foot { display:contents; }
+#cards .strip h3,#cards .strip .cat-pill,#cards .strip .strip-desc,#cards .strip .price-chip,#cards .strip .strip-duration,#cards .strip .strip-tap {
+  grid-row:auto; grid-column:auto; min-width:0; max-width:100%; white-space:normal;
+  overflow:visible; overflow-wrap:anywhere; text-overflow:clip; border-radius:0;
+}
+#cards .strip .cat-pill { grid-area:category; justify-self:start; text-align:left; padding:0; font-weight:600; }
+#cards .strip h3 { grid-area:title; align-self:start; font-weight:500; line-height:1.35; }
+#cards .strip .price-chip { grid-area:price; justify-self:end; text-align:right; max-width:clamp(76px,21vw,128px); min-width:0; padding:0; align-self:start; font-size:var(--fs-card-title); line-height:1.35; }
+#cards .strip .strip-desc { grid-area:description; margin:0; line-height:1.65; }
+#cards .strip .strip-duration { grid-area:duration; display:block; text-align:left; align-self:center; }
+#cards .strip .strip-tap { grid-area:action; justify-self:end; align-self:center; justify-content:flex-end; text-align:right; max-width:100%; }
+#cards .strip .strip-arrow { flex:0 0 14px; }
+#cards .strip.is-hidden { display:none !important; }
+/* Booking panel: readable sections, consistent insets and no clipped controls. */
+#popup-panel { border-radius:var(--radius); overflow-x:hidden; }
+#popup-panel .popup-photo { border-radius:0; }
+#popup-panel > div:last-child { padding:clamp(18px,4vw,30px) !important; border-radius:0; min-width:0; }
+#popup-panel > div:last-child > div:first-child { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:baseline; }
+#popup-panel #popup-title { flex:1 1 180px; min-width:0; line-height:1.35; }
+#popup-panel .popup-price-label { flex:0 1 auto; font-weight:600; color:var(--fg); }
+#popup-panel #popup-includes { margin-bottom:20px; }
+#popup-panel #popup-schedule-wrap,#popup-panel #popup-addons-wrap { border-top:1px solid var(--line); padding-top:4px; margin-top:20px; border-radius:0; }
+#popup-panel .option-btn,#popup-panel .addon-row,#popup-panel .popup-schedule-field input,#popup-panel .popup-schedule-field select,#popup-panel .popup-quote-btn,#popup-panel #popup-book { border-radius:var(--radius); min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+#popup-panel .option-btn { padding:12px max(12px,calc(var(--radius)*.55)) !important; }
+#popup-panel .addon-row { padding:12px max(12px,calc(var(--radius)*.55)); }
+#popup-panel #popup-total-row { background:var(--chip); border:0; padding:16px; border-radius:var(--radius); gap:8px; }
+#popup-panel #popup-total { max-width:100%; overflow-wrap:anywhere; }
+#popup-panel .popup-howto { border-radius:var(--radius); }
+#popup-panel #popup-book { padding:14px 18px !important; }
+#popup-panel .popup-quote-btn { padding:12px 18px !important; }
+@media(max-width:639px){
+  #cards .strip-list.is-cards { grid-template-columns:1fr; }
+  #about .contact-links .contact-link.is-both,#popup .contact-links .contact-link.is-both { flex:1 1 78px; flex-direction:column; min-height:62px; gap:5px; }
+  #popup-panel { border-radius:var(--radius) var(--radius) 0 0; }
+  #popup-panel #popup-title { flex-basis:100%; }
+  #popup-panel .popup-price-label { flex-basis:auto; }
+}
+@media(max-width:359px){
+  #cards .strip-list:not(.is-cards) .strip,#cards .strip-list.is-cards .strip-body {
+    grid-template-areas:'category category' 'title title' 'price price' 'description description' 'duration action';
+    grid-template-rows:auto auto auto 1fr auto; gap:7px 12px;
+  }
+  #cards .strip .price-chip { justify-self:start; text-align:left; max-width:100%; }
+}
+</style></head>
+<body id="site-top" class="bg-[var(--bg)] text-[var(--fg)] antialiased transition-colors duration-300"><div class="relative min-h-screen"><div id="site-rails" class="pointer-events-none fixed inset-y-0 left-1/2 w-full page-col -translate-x-1/2 z-0"></div>
+<header class="relative z-10 border-b border-[var(--line)]">
+  <div class="mx-auto w-full page-col px-6 sm:px-8 py-4 flex items-center justify-between">
+    <a href="#hero" class="flex items-center gap-3" aria-label="Nail Artilery — home">
+  <span class="grid size-9 shrink-0 place-items-center border border-[var(--cat)] font-serif text-xl leading-none text-[var(--cat)]">!</span>
+  <span class="flex flex-col leading-none"><span class="brand-name font-serif text-[15px] tracking-[0.32em]">Nail Artilery</span><span class="brand-subtitle mt-1 text-[8px] tracking-[0.32em] text-[var(--muted)]"></span></span>
+</a>
+
+    <div class="flex items-center gap-6"><nav class="flex gap-6 text-sm text-[var(--muted)]"><a href="#about" class="hover:text-[var(--fg)] transition-colors">About</a><a href="#cards" class="hover:text-[var(--fg)] transition-colors">Services</a><a href="#contact" class="hover:text-[var(--fg)] transition-colors">Contact</a></nav>
+      <button id="theme-toggle" aria-label="Toggle dark / light mode" title="Toggle dark / light mode" class="relative z-10 flex h-9 items-center justify-center bg-[var(--chip)] text-[var(--fg)] transition-colors hover:bg-[var(--hover)]"><span id="toggle-icon" class="text-[14px]">◐</span><span class="toggle-label" id="toggle-label">Dark</span></button>
+    </div>
+  </div>
+</header>
+<section id="hero" class="relative z-10"><div class="mx-auto w-full page-col px-6 sm:px-8 py-10 sm:py-14">
+    <div id="cover-wrap" class="group relative w-full overflow-hidden border border-[var(--line)] bg-[var(--chip)]" role="region" aria-roledescription="carousel" aria-label="Featured work">
+      <div class="cover-slide absolute inset-0 opacity-100 transition-opacity duration-[800ms] ease-in-out will-change-[opacity]" style="background: url('slide-flatlay.jpg') center/cover no-repeat;" role="img" aria-label="Pink, lavender and blue polish bottles with gold hearts"></div><div class="cover-slide absolute inset-0 opacity-0 transition-opacity duration-[800ms] ease-in-out will-change-[opacity]" style="background: url('slide-french.jpg') center/cover no-repeat;" role="img" aria-label="Pink French tip nails with tiny white flowers"></div><div class="cover-slide absolute inset-0 opacity-0 transition-opacity duration-[800ms] ease-in-out will-change-[opacity]" style="background: url('slide-chrome.jpg') center/cover no-repeat;" role="img" aria-label="Pink chrome nails with gold flakes"></div><div class="cover-slide absolute inset-0 opacity-0 transition-opacity duration-[800ms] ease-in-out will-change-[opacity]" style="background: url('slide-pedicure.jpg') center/cover no-repeat;" role="img" aria-label="Pink and lavender pedicure with heart art"></div><div class="cover-slide absolute inset-0 opacity-0 transition-opacity duration-[800ms] ease-in-out will-change-[opacity]" style="background: url('slide-trio.jpg') center/cover no-repeat;" role="img" aria-label="Pink, lavender and blue polish bottles with confetti"></div><div class="hero-shade absolute inset-0 pointer-events-none"></div>
+      <button id="prev-slide" aria-label="Previous slide" class="group/prev absolute left-0 top-0 bottom-0 w-[18%] z-20 flex items-center justify-start pl-4 cursor-pointer bg-gradient-to-r from-black/0 to-transparent hover:from-black/20 transition-all duration-500"><span class="block h-[1px] w-5 bg-white/0 group-hover/prev:bg-white/60 transition-all duration-500"></span></button>
+      <button id="next-slide" aria-label="Next slide" class="group/next absolute right-0 top-0 bottom-0 w-[18%] z-20 flex items-center justify-end pr-4 cursor-pointer bg-gradient-to-l from-black/0 to-transparent hover:from-black/20 transition-all duration-500"><span class="block h-[1px] w-5 bg-white/0 group-hover/next:bg-white/60 transition-all duration-500"></span></button>
+      <div class="hero-pagination absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10"><button class="cover-dot h-[2px] w-6 bg-white transition-all duration-500" aria-label="Slide 1" aria-current="true"></button><button class="cover-dot h-[2px] w-3 bg-white/40 hover:bg-white/70 transition-all duration-500" aria-label="Slide 2"></button><button class="cover-dot h-[2px] w-3 bg-white/40 hover:bg-white/70 transition-all duration-500" aria-label="Slide 3"></button><button class="cover-dot h-[2px] w-3 bg-white/40 hover:bg-white/70 transition-all duration-500" aria-label="Slide 4"></button><button class="cover-dot h-[2px] w-3 bg-white/40 hover:bg-white/70 transition-all duration-500" aria-label="Slide 5"></button></div>
+    </div>
+    <div class="hero-caption mt-4 flex flex-col items-start sm:items-center text-left sm:text-center"><p id="hero-tagline" aria-live="polite" class="text-[var(--muted)] text-lg max-w-xl leading-relaxed">Nails for guns ♥</p><div class="hero-location mt-3 flex items-center gap-1.5 text-[10px] tracking-[0.14em] uppercase text-[var(--muted)]/60"><span class="h-1 w-1 bg-[var(--muted)]/40"></span><span>Highveld Region, Secunda</span></div></div>
+  </div></section>
+<section id="about" class="relative z-10 border-t border-[var(--line)]" aria-label="About links"><div class="mx-auto w-full page-col"><div class="contact-links" data-link-style="both" data-icon-color="accent"><a href="https://wa.me/27681853317?text=Hi%20Nail%20Artilery%21%20I%20want%20to%20book%20an%20appointment%2C%20arm%20me%20to%20the%20nail..." target="_blank" rel="noopener noreferrer" class="contact-link is-both" data-icon="whatsapp" aria-label="WhatsApp" title="WhatsApp" style="--link-custom:#25D366"><svg class="contact-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.9c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg><span class="contact-link-label">WhatsApp</span></a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="contact-link is-both" data-icon="instagram" aria-label="Instagram" title="Instagram"><svg class="contact-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg><span class="contact-link-label">Instagram</span></a><a href="#cards" class="contact-link is-both" data-icon="list" aria-label="Price List" title="Price List"><svg class="contact-link-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span class="contact-link-label">Price List</span></a><a href="#gallery" class="contact-link is-both" data-icon="images" aria-label="Gallery" title="Gallery"><svg class="contact-link-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="16" height="16" rx="2"/><path d="M3 16H2V3a1 1 0 0 1 1-1h13v1M5 17l5-5 4 4 3-3 4 4"/><circle cx="15" cy="10" r="1.5"/></svg><span class="contact-link-label">Gallery</span></a></div>
+</div></section>
+<section id="cards" class="relative z-10 border-t border-[var(--line)]"><div class="mx-auto w-full page-col px-6 sm:px-8 py-10 sm:py-14"><div class="section-heading mb-4"><h2 class="font-serif text-2xl tracking-wide">Price List</h2></div><div class="filter-bar-wrap flex flex-col sm:flex-row gap-2"><div class="filter-bar flex gap-1 border border-[var(--line)] bg-[var(--chip)] p-0.5" role="group" aria-label="Filter services"><button type="button" data-filter="all" aria-pressed="true" class="filter-btn is-active-filter flex cursor-pointer items-center justify-center gap-1.5 px-2.5 py-1 text-center text-[11px] font-medium transition-all duration-200 bg-[var(--fg)] font-semibold text-[var(--bg)] shadow-sm"><span>All</span></button><button type="button" data-filter="classic" aria-pressed="false" class="filter-btn flex cursor-pointer items-center justify-center gap-1.5 px-2.5 py-1 text-center text-[11px] font-medium transition-all duration-200 text-[var(--muted)] hover:text-[var(--fg)]"><span style="display:inline-block;width:8px;height:8px;background:#D6336C"></span><span>Classic &amp; Trendy</span></button><button type="button" data-filter="glam" aria-pressed="false" class="filter-btn flex cursor-pointer items-center justify-center gap-1.5 px-2.5 py-1 text-center text-[11px] font-medium transition-all duration-200 text-[var(--muted)] hover:text-[var(--fg)]"><span style="display:inline-block;width:8px;height:8px;background:#8B7BC8"></span><span>Gel &amp; Glam</span></button><button type="button" data-filter="duos" aria-pressed="false" class="filter-btn flex cursor-pointer items-center justify-center gap-1.5 px-2.5 py-1 text-center text-[11px] font-medium transition-all duration-200 text-[var(--muted)] hover:text-[var(--fg)]"><span style="display:inline-block;width:8px;height:8px;background:#E8A87C"></span><span>Duo Specials</span></button></div>
+<label class="search-wrap flex shrink-0 items-center gap-2 border border-[var(--line)] bg-[var(--chip)] px-3 py-1 transition-shadow sm:w-[210px]"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="shrink-0 text-[var(--muted)]" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><input id="strip-search" type="search" placeholder="Search services…" autocomplete="off" class="w-full bg-transparent text-[13px] text-[var(--fg)] placeholder:text-[var(--muted)]" /><button type="button" id="search-clear" aria-label="Clear search" class="hidden shrink-0 text-[var(--muted)] hover:text-[var(--fg)]">✕</button></label>
+</div><p id="filter-count" class="mt-3 text-[12px] text-[var(--muted)]" aria-live="polite">Showing 13 of 13 services</p><p class="service-hint mt-1 text-[12px] text-[var(--muted)]">Tap a strip to open its details &amp; book.</p><div class="strip-list is-cards mt-6 overflow-hidden border-y border-[var(--line)] divide-y divide-[var(--line)]"><article data-open-popup data-category="classic" data-title="Classic Manicure" data-options="" data-price="R300" data-duration="± 45 min" data-image="slide-french.jpg" data-desc="A clean, classic manicure — shaped, buffed and finished to perfection." data-includes="Nail shaping|Cuticle care|Hand massage" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20a%20Classic%20Manicure." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="300" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-french.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Classic Manicure</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#D6336C;border-color:#D6336C">Classic &amp; Trendy</span></div><p class="strip-desc text-[var(--muted)]">A clean, classic manicure — shaped, buffed and finished to perfection.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R300</span></div></div></article>
+<article data-open-popup data-category="classic" data-title="Plain Gel Polish" data-options="" data-price="R150" data-duration="± 1 hour" data-image="slide-flatlay.jpg" data-desc="Glossy gel polish in your colour of choice — long-lasting shine." data-includes="Gel polish|Top coat finish" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20Plain%20Gel%20Polish." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="150" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-flatlay.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Plain Gel Polish</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#D6336C;border-color:#D6336C">Classic &amp; Trendy</span></div><p class="strip-desc text-[var(--muted)]">Glossy gel polish in your colour of choice — long-lasting shine.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R150</span></div></div></article>
+<article data-open-popup data-category="classic" data-title="Soft Gel Extension" data-options="" data-price="R200" data-duration="± 1.5 hours" data-image="slide-chrome.jpg" data-desc="Soft gel extensions for length and strength, finished with gel polish." data-includes="Soft gel extensions|Gel polish finish" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20a%20Soft%20Gel%20Extension." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="200" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-chrome.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Soft Gel Extension</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#D6336C;border-color:#D6336C">Classic &amp; Trendy</span></div><p class="strip-desc text-[var(--muted)]">Soft gel extensions for length and strength, finished with gel polish.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R200</span></div></div></article>
+<article data-open-popup data-category="classic" data-title="Basic Nail Art" data-options="" data-price="R10" data-duration="± 15 min" data-image="card-nailart-photo.jpg" data-desc="A touch of art — dots, lines, hearts or a single accent nail." data-includes="1 accent nail|Your design of choice" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20add%20Basic%20Nail%20Art." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="10" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="card-nailart-photo.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Basic Nail Art</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#D6336C;border-color:#D6336C">Classic &amp; Trendy</span></div><p class="strip-desc text-[var(--muted)]">A touch of art — dots, lines, hearts or a single accent nail.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R10</span></div></div></article>
+<article data-open-popup data-category="classic" data-title="Full Chrome Design" data-options="" data-price="R180" data-duration="± 1 hour" data-image="slide-chrome.jpg" data-desc="Full chrome — mirror shine in pink, gold or your colour." data-includes="Chrome powder finish|Top coat" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20a%20Full%20Chrome%20Design." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="180" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-chrome.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Full Chrome Design</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#D6336C;border-color:#D6336C">Classic &amp; Trendy</span></div><p class="strip-desc text-[var(--muted)]">Full chrome — mirror shine in pink, gold or your colour.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R180</span></div></div></article>
+<article data-open-popup data-category="classic" data-title="Full French Tip Set" data-options="" data-price="R250" data-duration="± 1.5 hours" data-image="slide-french.jpg" data-desc="The classic French tip set — clean, elegant, timeless." data-includes="French tips|Gel finish" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20a%20Full%20French%20Tip%20Set." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="250" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-french.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Full French Tip Set</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#D6336C;border-color:#D6336C">Classic &amp; Trendy</span></div><p class="strip-desc text-[var(--muted)]">The classic French tip set — clean, elegant, timeless.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R250</span></div></div></article>
+<article data-open-popup data-category="classic" data-title="Nail Repair" data-options="" data-price="R30" data-duration="± 20 min" data-image="slide-flatlay.jpg" data-desc="One broken nail? We fix it — good as new." data-includes="Single nail repair" data-wa="Hi%20Nail%20With%20Zee%21%20I%20need%20a%20Nail%20Repair." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="30" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-flatlay.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Nail Repair</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#D6336C;border-color:#D6336C">Classic &amp; Trendy</span></div><p class="strip-desc text-[var(--muted)]">One broken nail? We fix it — good as new.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R30</span></div></div></article>
+<article data-open-popup data-category="glam" data-title="Manicure + Gel Polish" data-options="" data-price="R100" data-duration="± 1 hour" data-image="slide-french.jpg" data-desc="Manicure and gel polish together — the everyday favourite." data-includes="Manicure|Gel polish" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20Manicure%20%2B%20Gel%20Polish." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="100" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-french.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Manicure + Gel Polish</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#8B7BC8;border-color:#8B7BC8">Gel &amp; Glam</span></div><p class="strip-desc text-[var(--muted)]">Manicure and gel polish together — the everyday favourite.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R100</span></div></div></article>
+<article data-open-popup data-category="glam" data-title="Plain Gel Polish Toes" data-options="" data-price="R120" data-duration="± 45 min" data-image="slide-pedicure.jpg" data-desc="Neat gel polish toes that last for weeks." data-includes="Gel polish toes" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20Plain%20Gel%20Polish%20Toes." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="120" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-pedicure.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Plain Gel Polish Toes</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#8B7BC8;border-color:#8B7BC8">Gel &amp; Glam</span></div><p class="strip-desc text-[var(--muted)]">Neat gel polish toes that last for weeks.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R120</span></div></div></article>
+<article data-open-popup data-category="glam" data-title="Premium Nail Art" data-options="" data-price="R15" data-duration="± 30 min" data-image="card-nailart-photo.jpg" data-desc="Detailed art — hand-painted designs, leopard, chrome accents and more." data-includes="Hand-painted design|Your inspo welcome" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20Premium%20Nail%20Art." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="15" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="card-nailart-photo.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Premium Nail Art</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#8B7BC8;border-color:#8B7BC8">Gel &amp; Glam</span></div><p class="strip-desc text-[var(--muted)]">Detailed art — hand-painted designs, leopard, chrome accents and more.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R15</span></div></div></article>
+<article data-open-popup data-category="glam" data-title="Gel Removal" data-options="" data-price="R50" data-duration="± 30 min" data-image="slide-flatlay.jpg" data-desc="Safe, gentle gel removal — no damage, no peeling." data-includes="Gentle removal|Nail care" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20a%20Gel%20Removal." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="50" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-flatlay.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Gel Removal</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#8B7BC8;border-color:#8B7BC8">Gel &amp; Glam</span></div><p class="strip-desc text-[var(--muted)]">Safe, gentle gel removal — no damage, no peeling.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R50</span></div></div></article>
+<article data-open-popup data-category="glam" data-title="Gel X Polish with Pedicure" data-options="" data-price="R190" data-duration="± 1.5 hours" data-image="slide-pedicure.jpg" data-desc="Gel X polish plus a full pedicure — hands and feet done." data-includes="Gel X polish|Full pedicure" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20Gel%20X%20Polish%20with%20Pedicure." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="190" data-options-priced="[]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-pedicure.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Gel X Polish with Pedicure</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#8B7BC8;border-color:#8B7BC8">Gel &amp; Glam</span></div><p class="strip-desc text-[var(--muted)]">Gel X polish plus a full pedicure — hands and feet done.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">R190</span></div></div></article>
+<article data-open-popup data-category="duos" data-title="Duo Specials" data-options="Classic Manicure + Gel Polish|Basic Spa Pedicure + Gel Toes Polish|Gel Polish Hands + Gel Toes|Gel Extensions + Gel Polish Toes" data-price="From R140" data-duration="± 1.5 hours" data-image="slide-trio.jpg" data-desc="Christmas Duo Specials — two treatments, one sweet price." data-includes="Pick your duo below|Limited time" data-wa="Hi%20Nail%20With%20Zee%21%20I%20want%20to%20book%20a%20Duo%20Special." class="strip group cursor-pointer transition-colors hover:bg-[var(--hover)]" data-base-price="140" data-options-priced="[{&quot;label&quot;: &quot;Classic Manicure + Gel Polish&quot;, &quot;price&quot;: 140.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: null}, {&quot;label&quot;: &quot;Basic Spa Pedicure + Gel Toes Polish&quot;, &quot;price&quot;: 220.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: null}, {&quot;label&quot;: &quot;Gel Polish Hands + Gel Toes&quot;, &quot;price&quot;: 210.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: null}, {&quot;label&quot;: &quot;Gel Extensions + Gel Polish Toes&quot;, &quot;price&quot;: 260.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: null}]" data-addons="[{&quot;label&quot;: &quot;Aftercare kit&quot;, &quot;price&quot;: 120.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Take-home cuticle oil + nail file kit&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;aftercare-kit&quot;}, {&quot;label&quot;: &quot;Removal of previous set&quot;, &quot;price&quot;: 100.0, &quot;priceDelta&quot;: null, &quot;desc&quot;: &quot;Any residue or clue or blemishes of old set can be removed at an additional cost.&quot;, &quot;duration&quot;: &quot;&quot;, &quot;id&quot;: &quot;Removal of previous set&quot;}]" data-disclaimer="Clean, Safe, Affordable, Quality Nails. Please arrive 10 minutes early." data-banking="{&quot;enabled&quot;: true, &quot;bankName&quot;: &quot;Absa          hngytmtymytmy&quot;, &quot;accountName&quot;: &quot;BABJNKS&quot;, &quot;payshapNumber&quot;: &quot;478278278278&quot;, &quot;accountNumber&quot;: &quot;52278782793&quot;, &quot;branchCode&quot;: &quot;6000000&quot;, &quot;promo&quot;: &quot;Pay in seconds with PayShap \u2014 no waiting, no delays. Your booking is secured the moment your payment lands.&quot;}"><img class="strip-image" src="slide-trio.jpg" alt="" loading="lazy"><div class="strip-body"><div class="strip-top"><h3>Duo Specials</h3><span class="cat-pill shrink-0 border tracking-[0.14em] uppercase font-medium" style="color:#E8A87C;border-color:#E8A87C">Duo Specials</span></div><p class="strip-desc text-[var(--muted)]">Christmas Duo Specials — two treatments, one sweet price.</p><div class="strip-foot border-t border-[var(--line)]"><span class="strip-tap flex items-center gap-1 font-medium text-[var(--muted)] group-hover:text-[var(--fg)]">View details <svg class="strip-arrow size-3.5 opacity-40 transition-all" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span><span class="strip-duration text-[var(--muted)]"></span><span class="price-chip font-semibold">From R140</span></div></div></article>
+</div><p id="filter-empty" class="hidden mt-6 border border-[var(--line)] p-6 text-center text-sm text-[var(--muted)]">No services in this category yet — try All.</p></div></section>
+<section id="contact" class="relative z-10 border-t border-[var(--line)]"><div class="mx-auto w-full page-col px-6 sm:px-8 py-10 sm:py-14 text-center"><h2 class="font-serif text-2xl tracking-wide">Book an appointment</h2><p class="mt-2 text-sm leading-relaxed text-[var(--muted)]">Send a message on WhatsApp with the service you want and we will confirm a time.</p><p class="contact-detail">Secunda</p><p class="contact-detail"></p><a  href="https://wa.me/27681853317?text=Hi%20Nail%20Artilery%21%20I%20want%20to%20book%20an%20appointment%2C%20arm%20me%20to%20the%20nail..." target="_blank" rel="noopener noreferrer" class="booking-action mt-5 inline-flex items-center justify-center gap-2 bg-[var(--cat)] px-5 py-3 text-sm font-semibold text-[var(--bg)] transition-opacity hover:opacity-90">Book on WhatsApp <svg class="size-3.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+</div></section>
+<section id="gallery" aria-labelledby="gallery-heading"><div class="page-col gallery-inner"><h2 id="gallery-heading">Gallery</h2><p>Explore our nail inspiration.</p><div class="gallery-grid"><figure><img src="slide-flatlay.jpg" alt="Pink, lavender and blue polish bottles with gold hearts" loading="lazy"><figcaption>Pink, lavender and blue polish bottles with gold hearts</figcaption></figure><figure><img src="slide-french.jpg" alt="Pink French tip nails with tiny white flowers" loading="lazy"><figcaption>Pink French tip nails with tiny white flowers</figcaption></figure><figure><img src="slide-chrome.jpg" alt="Pink chrome nails with gold flakes" loading="lazy"><figcaption>Pink chrome nails with gold flakes</figcaption></figure><figure><img src="slide-pedicure.jpg" alt="Pink and lavender pedicure with heart art" loading="lazy"><figcaption>Pink and lavender pedicure with heart art</figcaption></figure><figure><img src="slide-trio.jpg" alt="Pink, lavender and blue polish bottles with confetti" loading="lazy"><figcaption>Pink, lavender and blue polish bottles with confetti</figcaption></figure><figure><img src="card-nailart-photo.jpg" alt="Basic Nail Art" loading="lazy"><figcaption>Basic Nail Art</figcaption></figure></div></div></section><footer class="relative z-10 border-t border-[var(--line)]"><div class="mx-auto w-full page-col px-6 sm:px-8 py-8 flex justify-between items-center text-sm text-[var(--muted)]"><span>© 2026 Nail Artilery</span><span>Clean ♥ Safe ♥ Affordable ♥ Quality Nails</span></div></footer>
+</div>
+<div id="popup" class="is-closed fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-hidden="true"><button type="button" data-close-popup aria-label="Close pop-up" class="absolute inset-0 bg-black/60 backdrop-blur-[2px]"></button><div id="popup-panel" class="relative w-full popup-width max-h-[92vh] overflow-y-auto border border-[var(--line)] bg-[var(--bg)] shadow-2xl"><div class="relative popup-photo overflow-hidden bg-[var(--chip)]"><div id="popup-image" class="absolute inset-0" style="background: url('slide-french.jpg') center/cover no-repeat;"></div><span id="popup-pill" class="absolute left-3 top-3 border border-white/20 bg-black/40 px-2.5 py-1 text-[10px] tracking-[0.14em] uppercase text-white backdrop-blur">Classic &amp; Trendy</span><button type="button" data-close-popup aria-label="Close" class="absolute right-3 top-3 grid size-8 place-items-center border border-white/20 bg-black/40 text-white backdrop-blur hover:bg-black/60">✕</button></div><div class="p-4 sm:p-5"><div class="flex items-baseline justify-between gap-4"><h3 id="popup-title" class="popup-heading font-serif text-2xl tracking-wide">Classic Manicure</h3><span class="popup-price-label text-sm whitespace-nowrap">From <span id="popup-price" class="font-medium text-[var(--fg)]">R300</span></span></div><p id="popup-desc" class="mt-2 text-sm leading-relaxed text-[var(--muted)]">A clean, classic manicure — shaped, buffed and finished to perfection.</p><p class="mt-2 text-[12px] text-[var(--muted)]">Duration: <span id="popup-duration" class="text-[var(--fg)]">± 45 min</span></p><div id="popup-options" class="mt-4 flex gap-1 border border-[var(--line)] bg-[var(--chip)] p-0.5" role="group" aria-label="Choose option"></div><h4 class="mt-5 mb-2 text-[10px] tracking-[0.14em] uppercase text-[var(--muted)]">What&apos;s included</h4><ul id="popup-includes" class="space-y-2 text-sm text-[var(--muted)]"></ul><div id="popup-schedule-wrap"><h4 class="mt-5 mb-2 text-[10px] tracking-[0.14em] uppercase text-[var(--muted)]">Pick your appointment</h4><div class="popup-schedule"><label class="popup-schedule-field">Date<input type="date" id="popup-appt-date"></label><label class="popup-schedule-field">Time<select id="popup-appt-time"><option value="">Any time</option><option value="08:00">08:00</option><option value="09:00">09:00</option><option value="10:00">10:00</option><option value="11:00">11:00</option><option value="12:00">12:00</option><option value="13:00">13:00</option><option value="14:00">14:00</option><option value="15:00">15:00</option><option value="16:00">16:00</option><option value="17:00">17:00</option></select></label></div><p class="popup-appt-note">Your date shows on the quote and in your WhatsApp message.</p></div><div id="popup-addons-wrap"><h4 class="mt-5 mb-2 text-[10px] tracking-[0.14em] uppercase text-[var(--muted)]">Add extra services</h4><div id="popup-addons" role="group" aria-label="Add extra services"></div></div><div id="popup-total-row" class="mt-4 flex items-baseline justify-between gap-4 border-t border-[var(--line)] pt-3"><span class="text-sm text-[var(--muted)]">Total</span><span id="popup-total" class="text-base font-semibold text-[var(--fg)]"></span></div><div id="popup-ref-row" style="display:none" class="popup-ref-row">Quote ref: <span id="popup-ref"></span></div><div id="popup-disclaimer-wrap"><h4 class="mt-5 mb-2 text-[10px] tracking-[0.14em] uppercase text-[var(--muted)]">Good to know</h4><p id="popup-disclaimer" class="popup-disclaimer"></p></div><button type="button" id="popup-quote" class="popup-quote-btn">Download quote (PDF)</button><div class="popup-howto"><h4 class="mt-5 mb-2 text-[10px] tracking-[0.14em] uppercase text-[var(--muted)]">How booking works</h4><ol class="popup-howto-list"><li>Pick your appointment date &amp; time above.</li><li>Download your quote (PDF).</li><li>Tap Book on WhatsApp, then attach the quote PDF to your message — the shop owner receives the same copy with your booking request.</li></ol><p class="popup-howto-note">WhatsApp cannot attach the file automatically, so please attach it before you send.</p></div><a id="popup-book" href="https://wa.me/27681853317?text=Hi%20Nail%20Artilery%21%20I%20want%20to%20book%20an%20appointment%2C%20arm%20me%20to%20the%20nail..." target="_blank" rel="noopener noreferrer" class="booking-action mt-5 flex items-center justify-center gap-2 bg-[var(--cat)] px-4 py-3 text-sm font-semibold text-[var(--bg)] transition-opacity hover:opacity-90">Book on WhatsApp <svg class="size-3.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<div class="mt-4 border-t border-[var(--line)]"><div class="contact-links" data-link-style="both" data-icon-color="accent"><a href="https://wa.me/27681853317?text=Hi%20Nail%20Artilery%21%20I%20want%20to%20book%20an%20appointment%2C%20arm%20me%20to%20the%20nail..." target="_blank" rel="noopener noreferrer" class="contact-link is-both" data-icon="whatsapp" aria-label="WhatsApp" title="WhatsApp" style="--link-custom:#25D366"><svg class="contact-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.9c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg><span class="contact-link-label">WhatsApp</span></a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="contact-link is-both" data-icon="instagram" aria-label="Instagram" title="Instagram"><svg class="contact-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg><span class="contact-link-label">Instagram</span></a><a href="#cards" class="contact-link is-both" data-icon="list" aria-label="Price List" title="Price List"><svg class="contact-link-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span class="contact-link-label">Price List</span></a><a href="#gallery" class="contact-link is-both" data-icon="images" aria-label="Gallery" title="Gallery"><svg class="contact-link-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="16" height="16" rx="2"/><path d="M3 16H2V3a1 1 0 0 1 1-1h13v1M5 17l5-5 4 4 3-3 4 4"/><circle cx="15" cy="10" r="1.5"/></svg><span class="contact-link-label">Gallery</span></a></div>
+</div></div></div></div>
+
+<script>
+// Theme state changes colour only; preview and published preferences stay separate.
+(() => {
+  const root = document.documentElement;
+  const btn = document.getElementById('theme-toggle');
+  const icon = document.getElementById('toggle-icon');
+  const label = document.getElementById('toggle-label');
+  const preview = location.pathname.startsWith('/preview/');
+  const valid = value => value === 'dark' || value === 'light';
+  function apply(value, notify = false) {
+    if (!valid(value)) return;
+    root.dataset.theme = value;
+    if (icon) icon.textContent = value === 'light' ? '◑' : '◐';
+    if (label) label.textContent = value === 'light' ? 'Light' : 'Dark';
+    if (btn) {
+      btn.setAttribute('aria-pressed', String(value === 'dark'));
+      btn.setAttribute('aria-label', value === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+      btn.title = btn.getAttribute('aria-label');
+    }
+    if (notify && preview) {
+      const host = window.parent !== window ? window.parent : window.opener;
+      try { host?.postMessage({type:'zee-theme',theme:value},location.origin); } catch(e) {}
+    }
+    if (notify && !preview) try { localStorage.setItem('theme',value); } catch(e) {}
+  }
+  window.zeeSetTheme = value => apply(value);
+  let saved = "light";
+  if (!preview) try { const stored = localStorage.getItem('theme'); if(valid(stored)) saved=stored; } catch(e) {}
+  apply(saved);
+  btn?.addEventListener('click',()=>apply(root.dataset.theme === 'dark' ? 'light' : 'dark',true));
+  // The Studio preview uses <base href="/"> for images. Intercept internal
+  // anchors so they stay in the preview rather than navigating to Studio's root.
+  document.addEventListener('click',e=>{
+    const a=e.target.closest?.('a[href^="#"]');
+    if(!a||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    const hash=a.getAttribute('href'); if(!hash||hash==='#')return;
+    const target=document.getElementById(hash.slice(1)); if(!target)return;
+    if(document.querySelector('base')){
+      e.preventDefault(); target.scrollIntoView({block:'start'});
+      try{history.replaceState(null,'',location.pathname+location.search+hash);}catch(_){}
+    }
+  });
+  if (preview) {
+    const host = window.parent !== window ? window.parent : window.opener;
+    try { host?.postMessage({type:'zee-preview-ready'},location.origin); } catch(e) {}
+  }
+})();
+
+</script>
+<script>
+// Cover slider
+    (() => {
+      const taglines = ["Nails for guns \u2665", "Treat yourself, you deserve it \u2665", "Affordable \u2665 Quality Nails", "Christmas nail specials are here !!", "Contact us today!"];
+      const slides = document.querySelectorAll('.cover-slide');
+      const dots = document.querySelectorAll('.cover-dot');
+      const taglineEl = document.getElementById('hero-tagline');
+      const coverWrap = document.getElementById('cover-wrap');
+      const INTERVAL = 4500;
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let current = 0, timer = null, taglineTimer = null;
+
+      ["slide-flatlay.jpg", "slide-french.jpg", "slide-chrome.jpg", "slide-pedicure.jpg", "slide-trio.jpg"].forEach(src => { const i = new Image(); i.onload = () => console.log('✅ LOADED:', src); i.onerror = () => console.log('❌ MISSING:', src); i.src = src; });
+
+      function goTo(i) {
+        if (i === current) return;
+        slides[current].style.opacity = '0';
+        dots[current].classList.remove('w-6','bg-white'); dots[current].removeAttribute('aria-current');
+        dots[current].classList.add('w-3','bg-white/40');
+        current = i;
+        slides[current].style.opacity = '1';
+        dots[current].classList.add('w-6','bg-white'); dots[current].setAttribute('aria-current','true');
+        dots[current].classList.remove('w-3','bg-white/40');
+        if (taglineEl) {
+          taglineEl.style.opacity = '0';
+          taglineEl.style.transform = 'none';
+          clearTimeout(taglineTimer); // a rapid click must not land an old tagline on the new slide
+          taglineTimer = setTimeout(() => {
+            taglineEl.textContent = taglines[current % (taglines.length || 1)] || taglines[0] || "";
+            taglineEl.style.opacity = '1';
+            taglineEl.style.transform = 'none';
+          }, 200);
+        }
+      }
+      function next() { goTo((current + 1) % slides.length); }
+      function stop() { if (timer) { clearInterval(timer); timer = null; } }
+      function start() { stop(); if (prefersReduced) return; timer = setInterval(next, INTERVAL); } // idempotent: never stacks a second interval
+      dots.forEach((d, i) => { d.addEventListener('click', () => { stop(); goTo(i); start(); }); });
+      document.getElementById('prev-slide').addEventListener('click', () => { stop(); goTo((current - 1 + slides.length) % slides.length); start(); });
+      document.getElementById('next-slide').addEventListener('click', () => { stop(); goTo((current + 1) % slides.length); start(); });
+      coverWrap.addEventListener('mouseenter', stop);
+      coverWrap.addEventListener('mouseleave', start);
+      coverWrap.addEventListener('focusin', stop); // pause on keyboard focus, same as hover
+      coverWrap.addEventListener('focusout', (e) => { if (!coverWrap.contains(e.relatedTarget)) start(); }); // only resume when focus leaves the slider entirely, not when moving dot-to-dot
+      document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else start(); }); // don't burn through slides in a background tab
+      start();
+    })();
+
+</script>
+<script>
+// Filter + Search — category pills AND live search, both at once
+  (() => {
+    const btns = document.querySelectorAll('.filter-btn');
+    const strips = document.querySelectorAll('#cards .strip');
+    const countEl = document.getElementById('filter-count');
+    const emptyEl = document.getElementById('filter-empty');
+    const searchEl = document.getElementById('strip-search');
+    const clearEl = document.getElementById('search-clear');
+    const ACTIVE = ['bg-[var(--cat)]','font-semibold','text-[var(--bg)]','shadow-sm'];
+    const IDLE = ['text-[var(--muted)]','hover:text-[var(--fg)]'];
+    let currentFilter = 'all';
+    strips.forEach(s => { const d = s.querySelector('.strip-duration'); if (d) d.textContent = s.dataset.duration || ''; });
+    function setActive(activeBtn) {
+      btns.forEach(b => {
+        const on = b === activeBtn;
+        b.classList.remove(...ACTIVE, ...IDLE);
+        b.classList.add(...(on ? ACTIVE : IDLE));
+        b.classList.toggle('is-active-filter', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    function apply() {
+      const q = (searchEl.value || '').trim().toLowerCase();
+      let shown = 0;
+      strips.forEach(c => {
+        const catMatch = currentFilter === 'all' || c.dataset.category === currentFilter;
+        const hay = ((c.dataset.title||'') + ' ' + (c.dataset.desc||'') + ' ' + (c.dataset.category||'') + ' ' + (c.dataset.price||'') + ' ' + (c.dataset.options||'') + ' ' + (c.dataset.includes||'') + ' ' + (c.dataset.duration||'')).toLowerCase();
+        const match = catMatch && (!q || hay.includes(q));
+        c.classList.toggle('is-hidden', !match);
+        c.classList.toggle('is-shown', match);
+        if (match) shown++;
+      });
+      countEl.textContent = q ? 'Showing ' + shown + ' of ' + strips.length + ' services for "' + searchEl.value.trim() + '"' : 'Showing ' + shown + ' of ' + strips.length + ' services';
+      emptyEl.classList.toggle('hidden', shown !== 0);
+      if (shown === 0) emptyEl.textContent = q ? 'No matches for "' + searchEl.value.trim() + '" — try another word, or tap All.' : 'No services in this category yet — try All.';
+      clearEl.classList.toggle('hidden', !q);
+    }
+    btns.forEach(b => b.addEventListener('click', () => { currentFilter = b.dataset.filter; setActive(b); apply(); }));
+    searchEl.addEventListener('input', apply);
+    clearEl.addEventListener('click', () => { searchEl.value = ''; apply(); searchEl.focus(); });
+    apply();
+  })();
+
+</script>
+<script>
+// Pop-up — one modal, filled from the clicked card's data-* (no duplicate markup)
+  (() => {
+    const popup = document.getElementById('popup');
+    const panel = document.getElementById('popup-panel');
+    const titleEl = document.getElementById('popup-title');
+    const pillEl = document.getElementById('popup-pill');
+    const imgEl = document.getElementById('popup-image');
+    const descEl = document.getElementById('popup-desc');
+    const priceEl = document.getElementById('popup-price');
+    const durEl = document.getElementById('popup-duration');
+    const incEl = document.getElementById('popup-includes');
+    const bookEl = document.getElementById('popup-book');
+    const optsEl = document.getElementById('popup-options');
+    let lastFocus = null, baseWa = '', currentOption = '';
+    const pillLabel = {"classic": "Classic & Trendy", "glam": "Gel & Glam", "duos": "Duo Specials"};
+    const OPT = 'option-btn flex flex-1 cursor-pointer items-center justify-center gap-1.5 px-2.5 py-1.5 text-center text-[11px] font-medium transition-all duration-200 text-[var(--muted)] hover:text-[var(--fg)]';
+    const escapeText = x => String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const addonsEl = document.getElementById('popup-addons');
+    const disclaimerEl = document.getElementById('popup-disclaimer');
+    const disclaimerWrap = document.getElementById('popup-disclaimer-wrap');
+    const quoteEl = document.getElementById('popup-quote');
+    let curDisclaimer = '', curDuration = '', curRef = '';
+    const refRowEl = document.getElementById('popup-ref-row');
+    const refEl = document.getElementById('popup-ref');
+    function nextRef(){
+      var seq = 0;
+      try { seq = parseInt(localStorage.getItem('reach_quote_seq') || '0', 10) || 0; } catch(e){}
+      seq += 1;
+      try { localStorage.setItem('reach_quote_seq', String(seq)); } catch(e){}
+      var d = new Date();
+      var ymd = d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2);
+      return 'TR-' + ymd + '-' + ('000' + seq).slice(-4);
+    }
+    let curBanking = null;
+    function renderBanking(jsonStr){
+      // Banking details are PDF-only: never rendered on the card.
+      // This just holds them so downloadQuote() can print them.
+      try { curBanking = JSON.parse(jsonStr || ''); } catch(e){ curBanking = null; }
+    }
+    function renderDisclaimer(text){
+
+      curDisclaimer = text || '';
+      if (!disclaimerEl) return;
+      disclaimerEl.textContent = curDisclaimer;
+      if (disclaimerWrap) disclaimerWrap.style.display = curDisclaimer ? '' : 'none';
+    }
+    const apptDateEl = document.getElementById('popup-appt-date');
+    const apptTimeEl = document.getElementById('popup-appt-time');
+    let curApptDate = '', curApptTime = '';
+    function apptLabel(){
+      if (!curApptDate) return '';
+      var d = new Date(curApptDate + 'T12:00:00');
+      var s = d.toLocaleDateString('en-ZA', { weekday:'short', day:'numeric', month:'long', year:'numeric' });
+      return s + (curApptTime ? ' at ' + curApptTime : '');
+    }
+    function resetScheduler(){
+      curApptDate = ''; curApptTime = '';
+      if (apptDateEl) { apptDateEl.value = ''; var _t = new Date(); apptDateEl.min = _t.getFullYear() + '-' + ('0' + (_t.getMonth() + 1)).slice(-2) + '-' + ('0' + _t.getDate()).slice(-2); }
+      if (apptTimeEl) apptTimeEl.value = '';
+    }
+    if (apptDateEl && !apptDateEl.dataset.wired) { apptDateEl.dataset.wired = '1'; apptDateEl.addEventListener('change', function(){ curApptDate = apptDateEl.value; updateBook(); }); }
+    if (apptTimeEl && !apptTimeEl.dataset.wired) { apptTimeEl.dataset.wired = '1'; apptTimeEl.addEventListener('change', function(){ curApptTime = apptTimeEl.value; updateBook(); }); }
+    function pdfEsc(s){ return String(s||'').split('').map(function(c){ var n=c.charCodeAt(0); if (n<32||n>126) return '-'; return (c==='\\'||c==='('||c===')') ? '\\'+c : c; }).join(''); }
+    function pdfWrap(text, max){
+      var words = String(text||'').split(/\s+/), lines = [], line = '';
+      words.forEach(function(w){ if ((line + ' ' + w).trim().length > max && line) { lines.push(line); line = w; } else { line = (line + ' ' + w).trim(); } });
+      if (line) lines.push(line); return lines;
+    }
+    function downloadQuote(){
+      curRef = nextRef();
+      updateBook();
+      if (refEl) refEl.textContent = curRef;
+      if (refRowEl) refRowEl.style.display = '';
+      var r = calcTotal();
+      var totalText = r.total !== null ? fmtAmt(r.total) : 'Price on request' + (r.extra > 0 ? ' + ' + fmtAmt(r.extra) + ' extras' : '');
+      var dateStr = new Date().toLocaleDateString('en-ZA', { day:'numeric', month:'long', year:'numeric' });
+      // --- tiny PDF drawing helpers (points, A4 595 x 842, origin bottom-left) ---
+      var S = '';
+      function T(x, y, size, bold, cr, cg, cb, text){ S += 'BT /' + (bold ? 'F2' : 'F1') + ' ' + size + ' Tf ' + cr + ' ' + cg + ' ' + cb + ' rg ' + x + ' ' + y + ' Td (' + pdfEsc(text) + ') Tj ET\n'; }
+      function R(x, y, w, h, cr, cg, cb){ S += cr + ' ' + cg + ' ' + cb + ' rg ' + x + ' ' + y + ' ' + w + ' ' + h + ' re f\n'; }
+      function LN(x1, y1, x2, y2, grey){ S += grey + ' ' + grey + ' ' + grey + ' RG 0.5 w ' + x1 + ' ' + y1 + ' m ' + x2 + ' ' + y2 + ' l S\n'; }
+      function W(text, size, bold){ return text.length * size * (bold ? 0.58 : 0.52); }  // rough Helvetica width
+      var GOLD = [0.73, 0.64, 0.48], DARK = [0.06, 0.06, 0.06], MID = [0.35, 0.35, 0.35], LIGHT = [0.95, 0.95, 0.95], WHITE = [1, 1, 1];
+      var LM = 48, RM = 547, y;
+      // Header: gold bar
+      R(0, 792, 595, 50, GOLD[0], GOLD[1], GOLD[2]);
+      T(48, 812, 20, true, WHITE[0], WHITE[1], WHITE[2], 'Busisiwe Mazibuko');
+      T(48, 798, 9, false, WHITE[0], WHITE[1], WHITE[2], 'Highveld Region, Secunda');
+      T(RM - W('CAPE TOWN', 9, true), 798, 9, true, WHITE[0], WHITE[1], WHITE[2], 'CAPE TOWN');
+      // Title + ref box
+      T(LM, 752, 26, true, DARK[0], DARK[1], DARK[2], 'QUOTE');
+      T(LM, 734, 10, false, MID[0], MID[1], MID[2], 'Please quote this reference when booking.');
+      T(RM - W('Quote ref: ' + curRef, 10, true), 752, 10, true, DARK[0], DARK[1], DARK[2], 'Quote ref: ' + curRef);
+      T(RM - W('Date: ' + dateStr, 10, false), 734, 10, false, MID[0], MID[1], MID[2], 'Date: ' + dateStr);
+      LN(LM, 718, RM, 718, 0.8);
+      // Service
+      y = 696;
+      T(LM, y, 9, false, MID[0], MID[1], MID[2], 'SERVICE'); y -= 18;
+      T(LM, y, 14, true, DARK[0], DARK[1], DARK[2], titleEl ? titleEl.textContent : ''); y -= 8;
+      if (curDuration) { y -= 14; T(LM, y, 10, false, MID[0], MID[1], MID[2], 'Duration: ' + curDuration); }
+      if (apptLabel()) { y -= 14; T(LM, y, 10, true, DARK[0], DARK[1], DARK[2], 'Appointment: ' + apptLabel()); }
+      // Line items table
+      var items = [];
+      if (curOpt) items.push([curOpt.label, optTotal(curOpt) === null ? 'On request' : fmtAmt(optTotal(curOpt))]);
+      else items.push([titleEl.textContent, basePrice === null ? 'On request' : fmtAmt(basePrice)]);
+      curAddons.forEach(function(a){ items.push([a.label + ' (extra)', fmtAmt((a.price || 0) + (a.priceDelta || 0))]); });
+      y -= 30;
+      R(LM, y - 6, RM - LM, 22, DARK[0], DARK[1], DARK[2]);
+      T(LM + 10, y, 9, true, WHITE[0], WHITE[1], WHITE[2], 'DESCRIPTION');
+      T(RM - 10 - W('AMOUNT', 9, true), y, 9, true, WHITE[0], WHITE[1], WHITE[2], 'AMOUNT');
+      y -= 24;
+      items.forEach(function(it, i){
+        if (i % 2 === 1) R(LM, y - 6, RM - LM, 22, LIGHT[0], LIGHT[1], LIGHT[2]);
+        T(LM + 10, y, 10, false, DARK[0], DARK[1], DARK[2], it[0]);
+        T(RM - 10 - W(it[1], 10, false), y, 10, false, DARK[0], DARK[1], DARK[2], it[1]);
+        y -= 24;
+      });
+      LN(LM, y + 8, RM, y + 8, 0.8);
+      // Total row
+      y -= 6;
+      R(LM, y - 8, RM - LM, 28, 0.96, 0.93, 0.87);
+      T(LM + 10, y, 11, true, DARK[0], DARK[1], DARK[2], 'TOTAL');
+      T(RM - 10 - W(totalText, 11, true), y, 11, true, DARK[0], DARK[1], DARK[2], totalText);
+      y -= 44;
+      // Good to know box
+      if (curDisclaimer) {
+        var lines = pdfWrap(curDisclaimer, 82);
+        var boxH = 34 + lines.length * 14;
+        R(LM, y - boxH + 20, RM - LM, boxH, LIGHT[0], LIGHT[1], LIGHT[2]);
+        T(LM + 10, y, 9, true, DARK[0], DARK[1], DARK[2], 'GOOD TO KNOW');
+        y -= 16;
+        lines.forEach(function(l){ T(LM + 10, y, 9.5, false, MID[0], MID[1], MID[2], l); y -= 14; });
+        y -= 14;
+      }
+      // Pay instantly (only when banking is switched on in Studio)
+      if (curBanking && curBanking.enabled) {
+        y -= 8;
+        T(LM, y, 9, true, DARK[0], DARK[1], DARK[2], 'PAY INSTANTLY WITH PAYSHAP'); y -= 16;
+        pdfWrap(curBanking.promo || '', 82).forEach(function(l){ T(LM, y, 9.5, false, MID[0], MID[1], MID[2], l); y -= 14; });
+        y -= 2;
+        if (curBanking.payshapNumber) { T(LM, y, 12, true, GOLD[0], GOLD[1], GOLD[2], 'PayShap: ' + curBanking.payshapNumber); y -= 20; }
+        [['Bank', curBanking.bankName], ['Account name', curBanking.accountName], ['Account number', curBanking.accountNumber], ['Branch code', curBanking.branchCode], ['Payment reference', curRef]].forEach(function(pair){
+          if (pair[1]) { T(LM, y, 10, false, MID[0], MID[1], MID[2], pair[0] + ': ' + pair[1]); y -= 14; }
+        });
+        y -= 8;
+      }
+      // Footer
+      LN(LM, 92, RM, 92, 0.8);
+      T(LM, 74, 9, false, MID[0], MID[1], MID[2], 'This is a quote, not a confirmed booking. Send it on WhatsApp to confirm your appointment.');
+      T(LM, 58, 9, false, MID[0], MID[1], MID[2], 'WhatsApp: +' + '27681853317' + '  |  Quote ref: ' + curRef);
+      T(LM, 42, 9, true, GOLD[0], GOLD[1], GOLD[2], 'Thank you for choosing Busisiwe Mazibuko.');
+      var objs = [];
+      objs.push('<< /Type /Catalog /Pages 2 0 R >>');
+      objs.push('<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+      objs.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>');
+      objs.push('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
+      objs.push('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>');
+      objs.push('<< /Length ' + S.length + ' >>\nstream\n' + S + 'endstream');
+      var pdf = '%PDF-1.4\n', offsets = [0];
+      objs.forEach(function(o, i){
+        offsets.push(pdf.length);
+        pdf += (i + 1) + ' 0 obj\n' + o + '\nendobj\n';
+      });
+      var xrefAt = pdf.length, n = objs.length + 1;
+      pdf += 'xref\n0 ' + n + '\n0000000000 65535 f \n';
+      for (var k = 1; k < n; k++) { pdf += ('0000000000' + offsets[k]).slice(-10) + ' 00000 n \n'; }
+      pdf += 'trailer\n<< /Size ' + n + ' /Root 1 0 R >>\nstartxref\n' + xrefAt + '\n%%EOF';
+      var blob = new Blob([pdf], { type: 'application/pdf' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'Quote - ' + curRef + ' - ' + (titleEl ? titleEl.textContent : 'service').replace(/[^A-Za-z0-9 ]/g, '').trim() + '.pdf';
+      document.body.appendChild(a); a.click();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    }
+    if (quoteEl && !quoteEl.dataset.wired) { quoteEl.dataset.wired = '1'; quoteEl.addEventListener('click', downloadQuote); }
+    const addonsWrap = document.getElementById('popup-addons-wrap');
+    const totalEl = document.getElementById('popup-total');
+    let basePrice = null, baseIsFrom = false, curOpt = null, curAddons = [];
+    const SYM = "R";
+    function fmtAmt(n){ return SYM + (Math.round(n*100)/100).toFixed(2).replace(/\.00$/, ''); }
+    function parsePriced(str, fallbackPipe){
+      try { const j = JSON.parse(str||''); if (Array.isArray(j)) return j; } catch(e){}
+      return (fallbackPipe||'').split('|').filter(Boolean).map(function(l){ return {label:l, price:null, priceDelta:null, desc:'', duration:''}; });
+    }
+    function optTotal(o){
+      if (!o) return basePrice;
+      if (o.price !== null && o.price !== undefined) return o.price;
+      if (basePrice === null) return null;
+      return basePrice + (o.priceDelta || 0);
+    }
+    function calcTotal(){
+      var t = optTotal(curOpt);
+      var extra = 0; curAddons.forEach(function(a){ extra += (a.price || 0) + (a.priceDelta || 0); });
+      if (t === null) return { total: null, extra: extra };
+      return { total: t + extra, extra: extra };
+    }
+    function renderTotal(){
+      var r = calcTotal();
+      if (r.total === null) {
+        totalEl.textContent = r.extra > 0 ? 'Price on request + ' + fmtAmt(r.extra) + ' extras' : 'Price on request';
+      } else {
+        totalEl.textContent = (baseIsFrom && !(curOpt && curOpt.price !== null && curOpt.price !== undefined) ? 'From ' : '') + fmtAmt(r.total);
+      }
+      priceEl.textContent = totalEl.textContent;
+      if (priceEl.parentElement && priceEl.parentElement.childNodes[0]) priceEl.parentElement.childNodes[0].textContent = '';
+    }
+    function updateBook(){
+      var msg = baseWa || ("Booking request: " + titleEl.textContent);
+      var parts = [];
+      if (curOpt) parts.push(curOpt.label + (optTotal(curOpt) !== null ? ' (' + fmtAmt(optTotal(curOpt)) + ')' : ''));
+      curAddons.forEach(function(a){ parts.push('+ ' + a.label + ' (' + fmtAmt((a.price || 0) + (a.priceDelta || 0)) + ')'); });
+      if (parts.length) msg += ' — ' + parts.join(', ');
+      var r = calcTotal();
+      if (r.total !== null) msg += ' — Total: ' + (baseIsFrom && !(curOpt && curOpt.price != null) ? 'From ' : '') + fmtAmt(r.total);
+      if (apptLabel()) msg += ' — Appointment: ' + apptLabel();
+      if (curRef) msg += ' — Quote ref: ' + curRef;
+      const channel = "whatsapp";
+      bookEl.href = channel === 'phone' ? 'tel:' + "0658812914" : channel === 'email' ? 'mailto:' + "" + '?subject=' + encodeURIComponent(msg) : channel === 'form' ? "#contact" : 'https://wa.me/27681853317?text=' + encodeURIComponent(msg);
+    }
+    function renderOptions(str, pricedStr){
+      var opts = parsePriced(pricedStr, str);
+      optsEl.innerHTML = opts.map(function(o,i){
+        var tag = (o.price !== null && o.price !== undefined) ? fmtAmt(o.price)
+          : ((o.priceDelta) ? '+' + fmtAmt(o.priceDelta) : '');
+        return '<button type="button" data-idx="'+i+'" class="'+OPT+(i===0?' is-active':'')+'" aria-pressed="'+(i===0?'true':'false')+'"><span>'+escapeText(o.label)+'</span>' + (tag ? '<span class="opt-price">'+tag+'</span>' : '') + '</button>';
+      }).join('');
+      curOpt = opts[0] || null;
+      optsEl.style.display = opts.length ? '' : 'none';
+      optsEl.querySelectorAll('.option-btn').forEach(function(b){ b.addEventListener('click', function(){
+        optsEl.querySelectorAll('.option-btn').forEach(function(x){ x.classList.remove('is-active'); x.setAttribute('aria-pressed','false'); });
+        b.classList.add('is-active'); b.setAttribute('aria-pressed','true');
+        curOpt = opts[parseInt(b.dataset.idx, 10)] || null; renderTotal(); updateBook();
+      }); });
+      renderTotal(); updateBook();
+    }
+    function renderAddons(pricedStr){
+      var items = [];
+      try { items = JSON.parse(pricedStr||''); if (!Array.isArray(items)) items = []; } catch(e){ items = []; }
+      curAddons = [];
+      if (!addonsEl) return;
+      if (!items.length) { if (addonsWrap) addonsWrap.style.display = 'none'; return; }
+      if (addonsWrap) addonsWrap.style.display = '';
+      addonsEl.innerHTML = items.map(function(a,i){
+        var p = (a.price || 0) + (a.priceDelta || 0);
+        return '<label class="addon-row"><input type="checkbox" data-idx="'+i+'"><span class="addon-box" aria-hidden="true"></span><span class="addon-label">'+escapeText(a.label)+(a.desc ? '<span class="addon-desc">'+escapeText(a.desc)+'</span>' : '')+'</span><span class="addon-price">'+(p ? '+' + fmtAmt(p) : '')+'</span></label>';
+      }).join('');
+      addonsEl.querySelectorAll('input[type="checkbox"]').forEach(function(cb){ cb.addEventListener('change', function(){
+        curAddons = [];
+        addonsEl.querySelectorAll('input[type="checkbox"]:checked').forEach(function(c){ curAddons.push(items[parseInt(c.dataset.idx, 10)]); });
+        renderTotal(); updateBook();
+      }); });
+    }
+    function open(card){
+      const d = card.dataset;
+      titleEl.textContent = card.querySelector('h3')?.textContent || d.title || '';
+      descEl.textContent = d.desc || ''; var _rawPrice = (d.price || ''); var _isPoa = _rawPrice.indexOf('Price on request') === 0; var _isFrom = _rawPrice.indexOf('From ') === 0; priceEl.textContent = _isFrom ? _rawPrice.slice(5) : _rawPrice; if (priceEl.parentElement && priceEl.parentElement.childNodes[0]) priceEl.parentElement.childNodes[0].textContent = (_isFrom ? 'From ' : ''); durEl.textContent = d.duration || '';
+      pillEl.textContent = pillLabel[d.category] || d.category || '';
+      imgEl.style.backgroundImage = "url('" + (d.image||'image1.jpg') + "')";
+      incEl.replaceChildren(...(d.includes||'').split('|').filter(Boolean).map(s=>{const li=document.createElement('li');li.textContent='✓ '+s;return li;}));
+      baseWa = decodeURIComponent(d.wa||''); basePrice = (d.basePrice === '' || d.basePrice === undefined) ? null : parseFloat(d.basePrice); baseIsFrom = (d.price||'').indexOf('From ') === 0; curAddons = []; renderOptions(d.options, d.optionsPriced); renderAddons(d.addons); curRef = ''; if (refRowEl) refRowEl.style.display = 'none'; curDuration = d.duration || ''; renderDisclaimer(d.disclaimer); renderBanking(d.banking); resetScheduler(); updateBook(); if (d.fsTitle) titleEl.style.fontSize = d.fsTitle + 'px'; else titleEl.style.fontSize = ''; if (d.fsDesc) descEl.style.fontSize = d.fsDesc + 'px'; else descEl.style.fontSize = ''; var _dEl = document.getElementById('popup-disclaimer'); if (_dEl) { if (d.fsDisclaimer) _dEl.style.fontSize = d.fsDisclaimer + 'px'; else _dEl.style.fontSize = ''; }
+      lastFocus = document.activeElement;
+      popup.classList.remove('is-closed'); popup.classList.add('is-open'); popup.setAttribute('aria-hidden','false');
+      document.body.style.overflow='hidden'; panel.scrollTop = 0; panel.scrollTop=0; panel.querySelector('[data-close-popup]')?.focus({preventScroll:true});
+    }
+
+    function trapTab(e){ if(e.key!=='Tab'||!popup.classList.contains('is-open')) return; const els=[...popup.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter(el=>el.offsetParent!==null||el===document.activeElement); if(!els.length) return; const first=els[0], last=els[els.length-1]; if(e.shiftKey&&document.activeElement===first){ e.preventDefault(); last.focus(); } else if(!e.shiftKey&&document.activeElement===last){ e.preventDefault(); first.focus(); } }
+    popup.addEventListener('keydown', trapTab); // trap Tab inside the open pop-up
+    function close(){ popup.classList.remove('is-open'); popup.classList.add('is-closed'); popup.setAttribute('aria-hidden','true'); document.body.style.overflow=''; lastFocus?.focus(); }
+    document.querySelectorAll('[data-open-popup]').forEach(el=>{ el.setAttribute('tabindex','0'); el.setAttribute('role','button'); el.setAttribute('aria-label','View ' + (el.dataset.title || 'service')); el.addEventListener('click',()=>open(el)); el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(el); } }); });
+    popup.querySelectorAll('.contact-link[href^="#"]').forEach(a=>a.addEventListener('click',()=>{close();}));
+    document.querySelectorAll('[data-close-popup]').forEach(el=>el.addEventListener('click',close));
+    document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&popup.classList.contains('is-open')) close(); });
+  })();
+
+</script></body></html>
